@@ -1,0 +1,583 @@
+{
+  "nav": {
+    "how_we_help": "How We Help",
+    "success_stories": "Success Stories",
+    "ideas": "Ideas",
+    "problems": "Problems",
+    "diagnosis": "Diagnosis",
+    "talent": "Careers",
+    "contact": "Contact",
+
+    "home": "Home",
+    "contactt": "Contact",
+    "about": "About",
+    "landing": "Landing"
+  },
+  "home": {
+    "title": "Welcome",
+    "description": "This is the home page.",
+    "hero": {
+      "title": "Your system fails when you need it most",
+      "subtitle": "And every minute costs you money, customers and trust. We help companies scale without technical drama.",
+      "cta": "Let's talk",
+      "cta_secondary": "Learn more"
+    },
+    "features1": {
+      "label": "Operational differentiator",
+      "title": "Most detect the problem too late.",
+      "description": "Observability is not presented as monitoring. It is presented as real control of operations to detect degradation, understand causes and act before the business notices.",
+      "learn_more": "Learn more"
+    },
+    "features2": {
+      "label": "We are what you need",
+      "title": "You don't have a technology problem. You have a growth problem blocked by technology.",
+      "description": "We are ready for complex challenges and game-changing solutions."
+    },
+    "stats": {
+      "label": "Differentiator",
+      "title": "Strategic Observability",
+      "description": "Most companies don't know what's happening until it's too late. We design for anticipation. We move your system from \"manual reaction\" (firefighting) to \"total operational control\" (predictive anticipation)",
+      "uptime": "Uptime",
+      "mttr": "MTTR",
+      "response": "Response"
+    },
+    "cta": {
+      "title": "If your technology is slowing down your business, you don't need more noise.",
+      "description": "You need an honest diagnosis, a viable path and a team that has already been through similar scenarios.",
+      "button": "Let's talk",
+      "secondary": "Learn more"
+    }
+  },
+  "contact": {
+    "title": "Let's work together",
+    "description": "Tell us about your biggest challenge. Our team will design the perfect strategy for your organization.",
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Tu correo",
+      "job_title": "Job title",
+      "company": "Company",
+      "stack": "Stack technology",
+      "phone": "Phone",
+      "optional": "Optional",
+      "message": "How can we help you?",
+      "messageLimit": "Max 500 characters",
+      "budget": "Expected budget",
+      "budget_under_25k": "Less than $25K",
+      "budget_25k_50k": "$25K – $50K",
+      "budget_50k_100k": "$50K – $100K",
+      "budget_over_100k": "$100K+",
+      "submit": "Send message"
+    }
+  },
+  "outages": {
+    "cta": {
+      "title": "Do you want to get started?",
+      "subtitle": "Tell us about your case",
+      "button_text": "Contact",
+      "button_href": "#"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Learn more about our team."
+  },
+  "landing": {
+    "title": "Landing Page",
+    "description": "Learn more about our app."
+  },
+  "allCases":{
+    "title": "Real Transformations",
+    "description": "Cases where deep engineering changed the game. Data, context, decisions made.",
+    "cases": {
+      "scalability": {
+        "name": "Scalability issues",
+        "detail": "You add servers and performance stays the same. Your coupled monolith is the bottleneck, not the infrastructure.",
+        "cta": "Learn more"
+      },
+      "downtime": {
+        "name": "Production downtime",
+        "detail": "Unplanned downtime. Overloads. Cascading errors that bring everything down. Your system has no resilience.",
+        "cta": "Learn more"
+      },
+      "performance": {
+        "name": "Performance",
+        "detail": "Users experience lag. The experience is frustrating. They abandon before converting. Your latency is a revenue leak.",
+        "cta": "Learn more"
+      },
+      "legacy": {
+        "name": "Legacy systems",
+        "detail": "Your system is based on obsolete technology. Maintaining it is expensive and limits innovation.",
+        "cta": "Learn more"
+      }
+    }
+  },
+  "blog":{
+    "title": "Ideas to inspire.",
+    "description": "Discover ideas, trends, and solutions that help companies innovate and stay competitive.",
+    "entry": {
+      "scalability": {
+        "name": "Blog Entry 1 from internal file",
+        "detail": "You add servers and performance stays the same. Your coupled monolith is the bottleneck, not the infrastructure.",
+        "cta": "Learn more"
+      },
+      "downtime": {
+        "name": "Blog Entry 2 from github",
+        "detail": "Unplanned downtime. Overloads. Cascading errors that bring everything down. Your system has no resilience.",
+        "cta": "Learn more"
+      },
+      "performance": {
+        "name": "Blog Entry 3 from internal file",
+        "detail": "Users experience lag. The experience is frustrating. They abandon before converting. Your latency is a revenue leak.",
+        "cta": "Learn more"
+      },
+      "legacy": {
+        "name": "Blog Entry 4",
+        "detail": "Your system is based on obsolete technology. Maintaining it is expensive and limits innovation.",
+        "cta": "Learn more"
+      }
+    }
+  },
+  "problems":{
+    "title": "Problems",
+    "description": "Identify and resolve the main challenges that are holding your business back.",
+    "cases": {
+      "scalability": {
+        "name": "Scalability issues",
+        "detail": "You add servers and performance stays the same. Your coupled monolith is the bottleneck, not the infrastructure.",
+        "cta": "Learn more"
+      },
+      "downtime": {
+        "name": "Production downtime",
+        "detail": "Unplanned downtime. Overloads. Cascading errors that bring everything down. Your system has no resilience.",
+        "cta": "Learn more"
+      },
+      "performance": {
+        "name": "Performance",
+        "detail": "Users experience lag. The experience is frustrating. They abandon before converting. Your latency is a revenue leak.",
+        "cta": "Learn more"
+      },
+      "legacy": {
+        "name": "Legacy systems",
+        "detail": "Your system is based on obsolete technology. Maintaining it is expensive and limits innovation.",
+        "cta": "Learn more"
+      }
+    }
+  },
+  "successStories": {
+    "title": "Success Stories",
+    "description": "Discover the success stories of our clients."
+  },
+  "howWeHelp": {
+    "title": "How We Help",
+    "description": "Discover how we can help you achieve your goals.",
+    "hero": {
+      "title": "How We Help",
+      "description": "We help companies solve their most complex technical challenges.",
+      "cta_button": "Tell us about your case",
+      "cta_link": "#",
+      "secondary_link": "#",
+      "secondary_text": "Learn more"
+    },
+    "no_tasks_label": "We don't execute tasks",
+    "intervention_protocol": "Intervention protocol",
+    "cards": [
+      {
+        "id": 1,
+        "label": "Performance",
+        "title": "Software Architecture and Development",
+        "description": "Specialists in API design and microservices environments that scale without limit. Platforms capable of absorbing real demand."
+      },
+      {
+        "id": 2,
+        "label": "Releases",
+        "title": "DevOps and SRE",
+        "description": "Infrastructure automation and continuous delivery to reduce time to market."
+      },
+      {
+        "id": 3,
+        "label": "Security and compliance",
+        "title": "Cloud Computing",
+        "description": "Resource optimization to guarantee efficiency and cost savings."
+      },
+      {
+        "id": 4,
+        "label": "Impact",
+        "title": "Artificial Intelligence",
+        "description": "Workflow automation with AI-based tools. Integration of RAGs with internal company knowledge."
+      }
+    ],
+    "approach": "Our approach",
+    "timeline": [
+      {
+        "id": 1,
+        "step": "Step 1",
+        "name": "Observability",
+        "description": "We instrument your system to see what really happens."
+      },
+      {
+        "id": 2,
+        "step": "Step 2",
+        "name": "Measurement",
+        "description": "Clear baselines before any change."
+      },
+      {
+        "id": 3,
+        "step": "Step 3",
+        "name": "Experimentation",
+        "description": "Small changes, validated, without risking production."
+      },
+      {
+        "id": 4,
+        "step": "Step 4",
+        "name": "Evidence",
+        "description": "Decisions based on data, not intuition."
+      }
+    ],
+    "dna_company": {
+      "title": "Virtual Cave DNA",
+      "paragraphs": [
+        "Virtual Cave is a boutique IT consulting firm focused on software, cloud, DevOps, observability, applied AI and technical management. The common denominator is not the technology: it's the type of problem we solve.",
+        "We're called when growing is scary, when production is demanding too much, or when legacy has been accruing interest for years. We don't sell aspirational discourse. We sell judgment, execution and the ability to leave a more solid foundation than what we found.",
+        "If your system is already conditioning decisions, let's talk."
+      ],
+      "stats": [
+        {
+          "label": "Years of experience.",
+          "value": "10+"
+        },
+        {
+          "label": "Professionals on the team.",
+          "value": "70+"
+        },
+        {
+          "label": "Specialization in high availability.",
+          "value": "Solutions"
+        }
+      ]
+    },
+    "case_cards": [
+      {
+        "label": "Cases",
+        "title": "Architecture and development",
+        "buttonText": "View cases",
+        "buttonHref": "#",
+        "titleColor": "text-white"
+      },
+      {
+        "label": "View cases",
+        "title": "DevOps and SRE",
+        "buttonText": "View cases",
+        "buttonHref": "#",
+        "titleColor": "text-vc-white"
+      }
+    ],
+    "cta": {
+      "title": "Does this sound familiar?",
+      "subtitle": "Tell us about your case",
+      "button_text": "Contact",
+      "button_href": "#"
+    },
+    "cta_buttons": {
+      "primary": "Get started",
+      "secondary": "Learn more"
+    }
+  },
+  "diagnosis": {
+    "title": "Diagnosis",
+    "description": "Perform a diagnosis of your current situation."
+  },
+  "ideas": {
+    "title": "Ideas",
+    "description": "Explore new ideas and innovative solutions."
+  },
+  "talent": {
+    "title": "Talent",
+    "description": "Meet our team of talented professionals.",
+    "hero": {
+      "heading": "Join us",
+      "subtitle": "We are looking for passionate technology specialists who want to solve the most complex challenges in the IT sector.",
+      "open_positions": "View open positions",
+      "selection_process": "Our selection process"
+    },
+    "culture": {
+      "title": "Our culture",
+      "description": "We are a boutique IT consulting firm that believes technology should solve real problems. We care about details, technical excellence and measurable impact."
+    },
+    "benefits": {
+      "title": "Benefits of working with us",
+      "description": "Working with us means being part of a team committed to innovation, professional growth and a good work environment.",
+      "remote_work": "Remote work",
+      "competitive_salary": "Competitive salary",
+      "training_budget": "Training budget",
+      "collaborators": "Collaborators",
+      "remote_value": "100%",
+      "salary_value": "€",
+      "training_value": "Growth",
+      "collaborators_value": "70+"
+    },
+    "process": {
+      "title": "Our selection process",
+      "application": "Application",
+      "application_desc": "Send your CV and answer key questions. We want to understand your experience, motivations and how you fit with our culture.",
+      "initial_interview": "Initial interview",
+      "initial_interview_desc": "30min with our HR/Tech team. We want to get to know you, understand your experience and motivations.",
+      "technical_interview": "Technical interview",
+      "technical_interview_desc": "Deep-dive into architecture and problem-solving. We evaluate your ability to solve complex problems and your technical approach.",
+      "offer": "Offer",
+      "offer_desc": "Transparent and flexible negotiation. We want you to feel valued and motivated to join our team."
+    },
+    "no_ideal": {
+      "title": "Don't see your ideal position?",
+      "description": "If you are passionate about technical excellence and want to solve complex problems, tell us about yourself.",
+      "submit": "Send us your profile"
+    },
+    "form": {
+      "title": "Tell us about your profile",
+      "description": "Tell us about your experience, skills and professional goals. We want to know your talent and discover how you can grow with our team.",
+      "first_name": "First name",
+      "stack": "Stack",
+      "email": "Email",
+      "message": "Message",
+      "upload_cv": "Attach your CV",
+      "submit": "Send",
+      "privacy_note": "By submitting this form, I accept the terms and conditions.",
+      "privacy_link": "privacy policy"
+    }
+  },
+  "locale": {
+    "switch": "Switch language"
+  },
+
+  "scalabilitySolutions": {
+    "hero": {
+      "title": "Scalability Solutions",
+      "description": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat fugiat."
+    },
+    "metrics": {
+      "title": "Valuable Metrics",
+      "subtitle": "Your architecture shouldn't be the ceiling of your business.",
+      "description": "Rhoncus sagittis risus arcu erat lectus bibendum. Ut in adipiscing quis in viverra tristique sem. Ornare feugiat viverra eleifend fusce orci in quis amet. Sit in et vitae tortor, massa. Dapibus laoreet amet lacus nibh integer quis. Eu vulputate diam sit tellus quis at.",
+      "items": [
+        {
+          "stat": "10+ years",
+          "emphasis": "Companies",
+          "rest": "use laoreet amet lacus nibh integer quis."
+        },
+        {
+          "stat": "70+ professionals",
+          "emphasis": "Countries around the globe",
+          "rest": "lacus nibh integer quis."
+        },
+        {
+          "stat": "Specialization",
+          "emphasis": "Customer satisfaction",
+          "rest": "laoreet amet lacus nibh integer quis."
+        },
+        {
+          "stat": "12M+",
+          "emphasis": "Issues resolved",
+          "rest": "lacus nibh integer quis."
+        }
+      ]
+    },
+    "features": {
+      "title": "Inbox Features",
+      "subtitle": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis. Blandit aliquam sit nisl euismod mattis in.",
+      "items": [
+        {
+          "name": "Unlimited Inboxes",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Manage Team Members",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Spam Report",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Compose in Markdown",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Team Reporting",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Saved Replies",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        }
+      ]
+    },
+    "alternatingFeatures": [
+      {
+        "title": "Stay on top of customer support",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Get started",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      },
+      {
+        "title": "Better understand your customers",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Get started",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      }
+    ],
+    "technicalSpecs": {
+      "title": "Technical Specifications",
+      "description": "Organize is a system to keep your desk tidy and photo-worthy all day long. Procrastinate your work while you meticulously arrange items into dedicated trays.",
+      "items": [
+        {
+          "name": "Origin",
+          "description": "Designed by Good Goods, Inc."
+        },
+        {
+          "name": "Material",
+          "description": "Solid walnut base with rare earth magnets and polycarbonate add-ons."
+        },
+        {
+          "name": "Dimensions",
+          "description": "15\" x 3.75\" x .75\""
+        },
+        {
+          "name": "Finish",
+          "description": "Hand sanded and finished with natural oil"
+        },
+        {
+          "name": "Includes",
+          "description": "Pen Tray, Phone Tray, Small Tray, Large Tray, Sticky Note Holder"
+        },
+        {
+          "name": "Considerations",
+          "description": "Made from natural materials. Grain and color vary with each item."
+        }
+      ]
+    },
+    "logoCloud": {
+      "title": "We work with the leading cloud platforms."
+    },
+    "journalFeatures": {
+      "label": "Leatherbound Daily Journal",
+      "title": "All in the Details",
+      "description": "We've obsessed over every detail of this handcrafted journal to bring you the best materials for daily use.",
+      "items": [
+        {
+          "name": "Durable",
+          "description": "The leather cover and machined steel disc binding stand up to daily use for years to come."
+        },
+        {
+          "name": "Refillable",
+          "description": "Buy it once and refill as often as you need. Subscribe and save on routine refills."
+        },
+        {
+          "name": "Thoughtfully designed",
+          "description": "The comfortable disc binding allows you to quickly rearrange pages or combine lined, graph, and blank refills."
+        },
+        {
+          "name": "Locally made",
+          "description": "Responsibly and sustainably made real close to wherever you are, somehow."
+        }
+      ]
+    },
+    "cta": {
+      "title_line1": "Ready to get started?",
+      "title_line2": "Get in touch with us."
+    },
+    "buttons": {
+      "learn_more": "Learn more"
+    },
+    "heroStats": [
+      {
+        "name": "Offices worldwide",
+        "value": "12"
+      },
+      {
+        "name": "Full-time colleagues",
+        "value": "300+"
+      },
+      {
+        "name": "Hours per week",
+        "value": "40"
+      },
+      {
+        "name": "Paid time off",
+        "value": "Unlimited"
+      }
+    ],
+    "heroLinks": [
+      {
+        "name": "Architecture"
+      },
+      {
+        "name": "Technology"
+      },
+      {
+        "name": "Planning"
+      },
+      {
+        "name": "Automation"
+      }
+    ]
+  },
+
+  "footer": {
+    "description": "Virtual Cave enters when architecture, operations, or legacy systems are blocking revenue, experience, or execution speed.",
+    "sections": {
+      "solutions": "Solutions",
+      "support": "Support",
+      "company": "Company",
+      "legal": "Legal"
+    },
+    "solutions": {
+      "Navigation": "Navigation",
+      "marketing": "Marketing",
+      "analytics": "Analytics",
+      "automation": "Automation",
+      "commerce": "Commerce",
+      "insights": "Insights",
+      "solutions": "Solutions",
+
+      "how_we_help": "How We Help",
+      "success_stories": "Success Stories",
+      "ideas": "Ideas",
+      "problems": "Problems",
+      "diagnosis": "Diagnosis",
+      "talent": "Talent",
+      "contact": "Contact"
+    },
+      "services": {
+        "title": "Services",
+        "architecture": "Architecture",
+        "devops": "DevOps",
+        "cloud_migration": "Cloud Migration",
+        "ia_llm": "IA and LLM",
+        "obserbability_and_monitoring": "Observability and Monitoring"
+      },
+    "support": {
+      "submit_ticket": "Submit ticket",
+      "documentation": "Documentation",
+      "guides": "Guides"
+    },
+    "company": {
+      "about": "About",
+      "blog": "Blog",
+      "jobs": "Jobs",
+      "press": "Press"
+    },
+    "legal": {
+      "terms_of_service": "Terms of service",
+      "privacy_policy": "Privacy policy",
+      "license": "License"
+    },
+    "direct_canal":{
+      "title": "Direct Canal",
+      "phone": "+34 971 875 823",
+      "email": "info@virtualcave.io",
+      "address": "Carrer Licorers, 39, 07141 Es Figueral - Can Farineta, Illes Balears, Spain",
+      "linkedin": "LinkedIn"
+    },
+    "copyright": "2026 Virtual Cave. All rights reserved."
+  }
+}

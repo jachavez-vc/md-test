@@ -1,0 +1,582 @@
+{
+  "nav": {
+    "how_we_help": "Como ayudamos",
+    "success_stories": "Casos de éxito",
+    "ideas": "Ideas",
+    "problems": "Problemas",
+    "diagnosis": "Diagnóstico",
+    "talent": "Talento",
+    "contact": "Contacto",
+
+    "home": "Inicio",
+    "contactt": "Contacto",
+    "about": "Nosotros",
+    "landing": "Landing"
+  },
+  "home": {
+    "title": "Bienvenido",
+    "description": "Esta es la página de inicio.",
+    "hero": {
+      "title": "Tu sistema falla cuando más lo necesitas",
+      "subtitle": "Y cada minuto te cuesta dinero, clientes y confianza. Ayudamos a empresas a escalar sin drama técnico.",
+      "cta": "Hablemos",
+      "cta_secondary": "Saber más"
+    },
+    "features1": {
+      "label": "Diferenciador operativo",
+      "title": "La mayoría detecta el problema tarde.",
+      "description": "La observabilidad no se presenta como monitorización. Se presenta como control real de la operación para detectar degradación, entender causas y actuar antes de que el negocio lo note.",
+      "learn_more": "Saber más"
+    },
+    "features2": {
+      "label": "Somos lo que necesitas",
+      "title": "No tienes un problema de tecnología. Tienes un problema de crecimiento bloqueado",
+      "description": "Estamos listos para desafíos complejos y soluciones que cambian el juego."
+    },
+    "stats": {
+      "label": "Diferenciador",
+      "title": "Observabilidad Estratégica",
+      "description": "La mayoría de empresas no saben qué pasa hasta que es tarde. Nosotros diseñamos para la anticipación. Pasamos tu sistema de \"reacción manual\" (apagando incendios) a \"control operativo total\" (anticipación predictiva)",
+      "uptime": "Uptime",
+      "mttr": "MTTR",
+      "response": "Response"
+    },
+    "cta": {
+      "title": "Si tu tecnología está frenando al negocio, ya no necesitas más ruido.",
+      "description": "Necesitas un diagnóstico honesto, una ruta viable y un equipo que ya haya pasado por escenarios parecidos.",
+      "button": "Hablemos",
+      "secondary": "Saber más"
+    }
+  },
+  "contact": {
+    "title": "Trabajemos juntos",
+    "description": "Hablemos sobre lo que necesita tu organización. Diseñamos estrategias personalizadas que generan impacto, crecimiento y resultados medibles.",
+    "form": {
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "email": "Correo electrónico",
+      "job_title": "Cargo en la empresa",
+      "company": "Empresa",
+      "stack": "Stack tecnológico",
+      "phone": "Teléfono",
+      "optional": "Opcional",
+      "message": "¿Cómo podemos ayudarte?",
+      "messageLimit": "Máximo 500 caracteres",
+      "budget": "Presupuesto esperado",
+      "budget_under_25k": "Menos de $25K",
+      "budget_25k_50k": "$25K – $50K",
+      "budget_50k_100k": "$50K – $100K",
+      "budget_over_100k": "$100K+",
+      "submit": "Enviar mensaje"
+    }
+  },
+  "outages": {
+    "cta": {
+      "title": "¿Quieres empezar ya?",
+      "subtitle": "Hablanos de tu caso",
+      "button_text": "Contactar",
+      "button_href": "#"
+    }
+  },
+  "about": {
+    "title": "Nosotros",
+    "description": "Conoce más sobre nuestro equipo."
+  },
+  "landing": {
+    "title": "Página de aterrizaje",
+    "description": "Aprende más sobre nuestra aplicación."
+  },
+  "allCases": {
+    "title": "Transformaciones Reales",
+    "description": "Casos donde ingeniería profunda cambió el juego. Datos, contexto, decisiones tomadas.",
+    "cases": {
+      "scalability": {
+        "name": "No escala",
+        "detail": "Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.",
+        "cta": "Ver más"
+      },
+      "downtime": {
+        "name": "Caidas en producción",
+        "detail": "Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.",
+        "cta": "Ver más"
+      },
+      "performance": {
+        "name": "Rendimiento",
+        "detail": "Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.",
+        "cta": "Ver más"
+      },
+      "legacy": {
+        "name": "Legacy",
+        "detail": "Tu sistema está basado en tecnología obsoleta. Mantenerlo es costoso y limita la innovación.",
+        "cta": "Ver más"
+      }
+    }
+  },
+  "blog": {
+    "title": "Ideas que inspiran.",
+    "description": "Descubre ideas, tendencias y soluciones que ayudan a las empresas a innovar y mantenerse competitivas.",
+    "entry": {
+      "scalability": {
+        "name": "Entrada blog 1 desde archivo interno",
+        "detail": "Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.",
+        "cta": "Ver más"
+      },
+      "downtime": {
+        "name": "Entrada blog 2 desde github",
+        "detail": "Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.",
+        "cta": "Ver más"
+      },
+      "performance": {
+        "name": "Entrada blog 3 desde archivo interno",
+        "detail": "Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.",
+        "cta": "Ver más"
+      },
+      "legacy": {
+        "name": "Entrada blog 4 desde github",
+        "detail": "Tu sistema está basado en tecnología obsoleta. Mantenerlo es costoso y limita la innovación.",
+        "cta": "Ver más"
+      }
+    }
+  },
+  "problems": {
+    "title": "Problemas",
+    "description": "Identifica y resuelve los principales desafios que frenan tu negocio.",
+    "cases": {
+      "scalability": {
+        "name": "No escala",
+        "detail": "Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.",
+        "cta": "Ver más"
+      },
+      "downtime": {
+        "name": "Caidas en producción",
+        "detail": "Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.",
+        "cta": "Ver más"
+      },
+      "performance": {
+        "name": "Rendimiento",
+        "detail": "Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.",
+        "cta": "Ver más"
+      },
+      "legacy": {
+        "name": "Legacy",
+        "detail": "Tu sistema está basado en tecnología obsoleta. Mantenerlo es costoso y limita la innovación.",
+        "cta": "Ver más"
+      }
+    }
+  },
+  "successStories": {
+    "title": "Casos de éxito",
+    "description": "Conoce los casos de éxito de nuestros clientes."
+  },
+  "howWeHelp": {
+    "title": "Cómo ayudamos",
+    "description": "Descubre cómo podemos ayudarte a lograr tus objetivos.",
+    "hero": {
+      "title": "Cómo te ayudamos",
+      "description": "Ayudamos a empresas a resolver sus desafíos técnicos más complejos.",
+      "cta_button": "Hablanos de tu caso",
+      "cta_link": "#",
+      "secondary_link": "#",
+      "secondary_text": "Saber más"
+    },
+    "no_tasks_label": "No ejecutamos tareas",
+    "intervention_protocol": "Protocolo de intervención",
+    "cards": [
+      {
+        "id": 1,
+        "label": "Performance",
+        "title": "Arquitectura y Desarrollo Software",
+        "description": "Especialistas en diseño de APIs y entornos de microservicios que escalan sin límite. Plataformas capaces de absorber demanda real."
+      },
+      {
+        "id": 2,
+        "label": "Releases",
+        "title": "DevOps y SRE",
+        "description": "Automatización de infraestructura y entrega continua para bajar el time to market."
+      },
+      {
+        "id": 3,
+        "label": "Seguridad y compliance",
+        "title": "Cloud Computing",
+        "description": "Optimización de recursos para garantizar eficiencia y ahorro de costes."
+      },
+      {
+        "id": 4,
+        "label": "Impacto",
+        "title": "Inteligencia Artificial",
+        "description": "Automatización de flujos con herramientas basadas en IA. Integración de RAGs con conocimiento interno de la empresa."
+      }
+    ],
+    "approach": "Nuestro enfoque",
+    "timeline": [
+      {
+        "id": 1,
+        "step": "Paso 1",
+        "name": "Observabilidad",
+        "description": "Instrumentamos tu sistema para ver qué realmente pasa."
+      },
+      {
+        "id": 2,
+        "step": "Paso 2",
+        "name": "Medición",
+        "description": "Baselines claros antes de cualquier cambio."
+      },
+      {
+        "id": 3,
+        "step": "Paso 3",
+        "name": "Experimentación",
+        "description": "Cambios pequeños, validados, sin arriesgar producción."
+      },
+      {
+        "id": 4,
+        "step": "Paso 4",
+        "name": "Evidencia",
+        "description": "Decisiones basadas en datos, no en intuición."
+      }
+    ],
+    "dna_company": {
+      "title": "ADN Virtual Cave",
+      "paragraphs": [
+        "Virtual Cave es una consultora boutique IT con foco en software, cloud, DevOps, observabilidad, IA aplicada y management técnico. El común denominador no es la tecnología: es el tipo de problema que resolvemos.",
+        "Nos llaman cuando crecer da miedo, cuando producción manda demasiado o cuando el legacy lleva años cobrando intereses. No vendemos discurso aspiracional. Vendemos criterio, ejecución y capacidad para dejar una base más sólida que la que encontramos.",
+        "Si tu sistema ya está condicionando decisiones, conversemos."
+      ],
+      "stats": [
+        {
+          "label": "Años de experiencia.",
+          "value": "10+"
+        },
+        {
+          "label": "Profesionales en el equipo.",
+          "value": "70+"
+        },
+        {
+          "label": "Especialización en alta disponibilidad.",
+          "value": "Soluciones"
+        }
+      ]
+    },
+    "case_cards": [
+      {
+        "label": "Casos",
+        "title": "Arquitectura y desarrollo",
+        "buttonText": "Ver casos",
+        "buttonHref": "#",
+        "titleColor": "text-white"
+      },
+      {
+        "label": "Ver casos",
+        "title": "Devops y SRE",
+        "buttonText": "Ver casos",
+        "buttonHref": "#",
+        "titleColor": "text-vc-white"
+      }
+    ],
+    "cta": {
+      "title": "¿Te suenan conocidos?",
+      "subtitle": "Hablanos de tu caso",
+      "button_text": "Contactar",
+      "button_href": "#"
+    },
+    "cta_buttons": {
+      "primary": "Comenzar",
+      "secondary": "Saber más"
+    }
+  },
+  "diagnosis": {
+    "title": "Diagnóstico",
+    "description": "Realiza un diagnóstico de tu situación actual."
+  },
+  "ideas": {
+    "title": "Ideas",
+    "description": "Explora nuevas ideas y soluciones innovadoras."
+  },
+  "talent": {
+    "title": "Talento",
+    "description": "Conoce nuestro equipo de talentosos profesionales.",
+    "hero": {
+      "heading": "Únete",
+      "subtitle": "Buscamos especialistas apasionados por la tecnología que quieren resolver los desafíos más complejos del sector IT.",
+      "open_positions": "Ver posiciones abiertas",
+      "selection_process": "Nuestro proceso de selección"
+    },
+    "culture": {
+      "title": "Nuestra cultura",
+      "description": "Somos una consultora boutique IT que cree que la tecnología debe resolver problemas reales. Nos importan los detalles, la excelencia técnica y el impacto medible."
+    },
+    "benefits": {
+      "title": "Ventajas de trabajar con nosotros",
+      "description": "Trabajar con nosotros significa formar parte de un equipo comprometido con la innovación, el crecimiento profesional y el buen ambiente laboral.",
+      "remote_work": "Trabajo remoto",
+      "competitive_salary": "Sueldo competitivo",
+      "training_budget": "Presupuesto para formación",
+      "collaborators": "Colaboradores",
+      "remote_value": "100%",
+      "salary_value": "€",
+      "training_value": "Crecimiento",
+      "collaborators_value": "70+"
+    },
+    "process": {
+      "title": "Nuestro proceso de selección",
+      "application": "Candidatura",
+      "application_desc": "Envía tu CV y responde preguntas clave. Queremos entender tu experiencia, tus motivaciones y cómo encajas con nuestra cultura.",
+      "initial_interview": "Entrevista inicial",
+      "initial_interview_desc": "30min con nuestro equipo de RH/Tech. Queremos conocerte, entender tu experiencia y tus motivaciones.",
+      "technical_interview": "Entrevista técnica",
+      "technical_interview_desc": "Deep-dive en arquitectura y problem-solving. Evaluamos tu capacidad para resolver problemas complejos y tu enfoque técnico.",
+      "offer": "Oferta",
+      "offer_desc": "Negociación transparente y flexible. Queremos que te sientas valorado y motivado a unirte a nuestro equipo."
+    },
+    "no_ideal": {
+      "title": "¿No ves tu posición ideal?",
+      "description": "Si te apasiona la excelencia técnica y quieres resolver problemas complejos, cuéntanos sobre ti.",
+      "submit": "Envianos tu perfil"
+    },
+    "form": {
+      "title": "Hablanos de tu perfil",
+      "description": "Cuéntanos sobre tu experiencia, habilidades y objetivos profesionales. Queremos conocer tu talento y descubrir cómo puedes crecer junto a nuestro equipo.",
+      "first_name": "Nombre",
+      "stack": "Stack",
+      "email": "Email",
+      "message": "Mensaje",
+      "upload_cv": "Adjunta tu CV",
+      "submit": "Enviar",
+      "privacy_note": "Al enviar este formulario, acepto los términos y condiciones.",
+      "privacy_link": "política de privacidad"
+    }
+  },
+  "locale": {
+    "switch": "Cambiar idioma"
+  },
+
+  "scalabilitySolutions": {
+    "hero": {
+      "title": "Soluciones de Escalabilidad",
+      "description": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat fugiat."
+    },
+    "metrics": {
+      "title": "Métricas Valiosas",
+      "subtitle": "Tu arquitectura no debería ser el techo de tu negocio.",
+      "description": "Rhoncus sagittis risus arcu erat lectus bibendum. Ut in adipiscing quis in viverra tristique sem. Ornare feugiat viverra eleifend fusce orci in quis amet. Sit in et vitae tortor, massa. Dapibus laoreet amet lacus nibh integer quis. Eu vulputate diam sit tellus quis at.",
+      "items": [
+        {
+          "stat": "10+ años",
+          "emphasis": "Empresas",
+          "rest": "use laoreet amet lacus nibh integer quis."
+        },
+        {
+          "stat": "70+ profesionales",
+          "emphasis": "Países alrededor del mundo",
+          "rest": "lacus nibh integer quis."
+        },
+        {
+          "stat": "Especialización",
+          "emphasis": "Satisfacción del cliente",
+          "rest": "laoreet amet lacus nibh integer quis."
+        },
+        {
+          "stat": "12M+",
+          "emphasis": "Problemas resueltos",
+          "rest": "lacus nibh integer quis."
+        }
+      ]
+    },
+    "features": {
+      "title": "Características de Inbox",
+      "subtitle": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis. Blandit aliquam sit nisl euismod mattis in.",
+      "items": [
+        {
+          "name": "Bandejas Ilimitadas",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Gestionar Miembros del Equipo",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Reporte de Spam",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Componer en Markdown",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Informes del Equipo",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        },
+        {
+          "name": "Respuestas Guardadas",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
+        }
+      ]
+    },
+    "alternatingFeatures": [
+      {
+        "title": "Mantente al tanto del soporte al cliente",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Comenzar",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      },
+      {
+        "title": "Entiende mejor a tus clientes",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Comenzar",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      }
+    ],
+    "technicalSpecs": {
+      "title": "Especificaciones Técnicas",
+      "description": "Organize es un sistema para mantener tu escritorio limpio y digno de foto todo el día. Procrastina tu trabajo mientras organizas meticulosamente los artículos en bandejas dedicadas.",
+      "items": [
+        {
+          "name": "Origen",
+          "description": "Diseñado por Good Goods, Inc."
+        },
+        {
+          "name": "Material",
+          "description": "Base de nogal sólido con imanes de tierras raras y complementos de policarbonato."
+        },
+        {
+          "name": "Dimensiones",
+          "description": "15\" x 3.75\" x .75\""
+        },
+        {
+          "name": "Acabado",
+          "description": "Lijado a mano y terminado con aceite natural"
+        },
+        {
+          "name": "Incluye",
+          "description": "Bandeja de Bolígrafos, Bandeja de Teléfono, Bandeja Pequeña, Bandeja Grande, Soporte de Notas Adhesivas"
+        },
+        {
+          "name": "Consideraciones",
+          "description": "Hecho con materiales naturales. El grano y el color varían con cada artículo."
+        }
+      ]
+    },
+    "logoCloud": {
+      "title": "Trabajamos con las principales plataformas en la nube."
+    },
+    "journalFeatures": {
+      "label": "Diario Encuadernado en Cuero",
+      "title": "Todo en los Detalles",
+      "description": "Nos hemos obsesionado con cada detalle de este diario hecho a mano para brindarte los mejores materiales para uso diario.",
+      "items": [
+        {
+          "name": "Duradero",
+          "description": "La cubierta de cuero y la encuadernación de disco de acero mecanizado resisten el uso diario durante años."
+        },
+        {
+          "name": "Rellenable",
+          "description": "Cómpralo una vez y rellénalo tantas veces como necesites. Suscríbete y ahorra en recargas rutinarias."
+        },
+        {
+          "name": "Diseñado Cuidadosamente",
+          "description": "La encuadernación de disco cómoda te permite reorganizar rápidamente páginas o combinar refrescos de rayas, gráficos y en blanco."
+        },
+        {
+          "name": "Hecho Localmente",
+          "description": "Hecho de manera responsable y sostenible muy cerca de donde estés, de alguna manera."
+        }
+      ]
+    },
+    "cta": {
+      "title_line1": "¿Listo para comenzar?",
+      "title_line2": "Ponte en contacto con nosotros."
+    },
+    "buttons": {
+      "learn_more": "Saber más"
+    },
+    "heroStats": [
+      {
+        "name": "Oficinas en el mundo",
+        "value": "12"
+      },
+      {
+        "name": "Colegas a tiempo completo",
+        "value": "300+"
+      },
+      {
+        "name": "Horas por semana",
+        "value": "40"
+      },
+      {
+        "name": "Tiempo libre remunerado",
+        "value": "Ilimitado"
+      }
+    ],
+    "heroLinks": [
+      {
+        "name": "Arquitectura"
+      },
+      {
+        "name": "Tecnología"
+      },
+      {
+        "name": "Planificación"
+      },
+      {
+        "name": "Automatización"
+      }
+    ]
+  },
+
+  "footer": {
+    "description": "Virtual Cave entra cuando la arquitectura, la operación o el legacy ya están bloqueando ingresos, experiencia o velocidad de ejecución.",
+    "sections": {
+      "solutions": "Soluciones",
+      "support": "Soporte",
+      "company": "Empresa",
+      "legal": "Legal"
+    },
+    "solutions": {
+      "Navigation": "Navegación",
+      "marketing": "Marketing",
+      "analytics": "Análisis",
+      "automation": "Automatización",
+      "commerce": "Comercio",
+      "insights": "Perspectivas",
+
+      "how_we_help": "Como ayudamos",
+      "success_stories": "Casos de éxito",
+      "ideas": "Ideas",
+      "problems": "Problemas",
+      "diagnosis": "Diagnóstico",
+      "talent": "Talento",
+      "contact": "Contacto"
+    },
+    "services": {
+      "title": "Servicios",
+      "architecture": "Arquitectura",
+      "devops": "DevOps",
+      "cloud_migration": "Migración a la nube",
+      "ia_llm": "IA y LLM",
+      "obserbability_and_monitoring": "Observabilidad y Monitoreo"
+    },
+    "support": {
+      "submit_ticket": "Enviar ticket",
+      "documentation": "Documentación",
+      "guides": "Guías"
+    },
+    "company": {
+      "about": "Acerca de",
+      "blog": "Blog",
+      "jobs": "Empleos",
+      "press": "Prensa"
+    },
+    "legal": {
+      "terms_of_service": "Términos de servicio",
+      "privacy_policy": "Política de privacidad",
+      "license": "Licencia"
+    },
+    "direct_canal":{
+      "title": "Virtual Cave",
+      "phone": "+34 971 875 823",
+      "email": "info@virtualcave.io",
+      "address": "Carrer Licorers, 39, 07141 Es Figueral - Can Farineta, Illes Balears, España",
+      "linkedin": "LinkedIn"
+    },
+    "copyright": "2026 Virtual Cave. Todos los derechos reservados."
+  }
+}
