@@ -548,11 +548,12 @@
     },
     "services": {
       "title": "Servicios",
-      "architecture": "Arquitectura",
-      "devops": "DevOps",
-      "cloud_migration": "Migración a la nube",
-      "ia_llm": "IA y LLM",
-      "obserbability_and_monitoring": "Observabilidad y Monitoreo"
+        "architecture": "Arquitectura",
+        "development": "Desarrollo",
+        "devops": "DevOps",
+        "architecture_cloud": "Arquitectura en la nube",
+        "ia_automation": "IA y automatización",
+        "observability": "Observabilidad"
     },
     "support": {
       "submit_ticket": "Enviar ticket",
@@ -571,7 +572,7 @@
       "license": "Licencia"
     },
     "direct_canal":{
-      "title": "Virtual Cave",
+      "title": "Canal directo",
       "phone": "+34 971 875 823",
       "email": "info@virtualcave.io",
       "address": "Carrer Licorers, 39, 07141 Es Figueral - Can Farineta, Illes Balears, España",

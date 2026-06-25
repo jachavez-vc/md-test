@@ -543,17 +543,18 @@
       "success_stories": "Success Stories",
       "ideas": "Ideas",
       "problems": "Problems",
-      "diagnosis": "Diagnosis",
+      "diagnosis": "Business Assessment",
       "talent": "Talent",
       "contact": "Contact"
     },
       "services": {
         "title": "Services",
         "architecture": "Architecture",
+        "development": "Development",
         "devops": "DevOps",
-        "cloud_migration": "Cloud Migration",
-        "ia_llm": "IA and LLM",
-        "obserbability_and_monitoring": "Observability and Monitoring"
+        "architecture_cloud": "Architecture cloud",
+        "ia_automation": "IA and automation",
+        "observability": "Observability"
       },
     "support": {
       "submit_ticket": "Submit ticket",

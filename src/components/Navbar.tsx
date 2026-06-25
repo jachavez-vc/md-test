@@ -138,12 +138,12 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 w-full isolate z-50 bg-white shadow-sm h-20">
       <nav aria-label="Global" className="flex items-center justify-between p-6 lg:px-8">
         <div className="flex lg:flex-1">
-          <a href={`/${locale}`} className="-m-1.5 p-1.5 flex items-center gap-0">
+          <a href={`/${locale}`} className="-m-1.5 p-1.5 flex items-center gap-1">
             <span className="sr-only">Virtual Cave</span>
             <img
               alt="Logo"
               src="/icon/favicon.ico"
-              className="h-12 w-auto"
+              className="h-10 w-auto"
             />
             <span className="text-2xl font-medium text-gray-900">Virtual Cave</span>
           </a>
@@ -161,7 +161,7 @@ export default function Navbar() {
         
         <div className="hidden lg:flex lg:flex-1 lg:items-center lg:justify-end lg:gap-x-6">
             <PopoverGroup className="flex gap-x-6">
-              <a href={`/${locale}/how-we-help`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/how-we-help`) ? 'underline decoration-[var(--color-vc-magenta-deep)] underline-offset-10 decoration-2 ' : ''}`}>
+              <a href={`/${locale}/how-we-help`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/how-we-help`) || isActive(`/${locale}/como-ayudamos`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2 ' : ''}`}>
                 {t('how_we_help')}
               </a>
               <Popover>
@@ -305,13 +305,13 @@ export default function Navbar() {
                 </PopoverPanel>
               </Popover>
               
-          <a href={`/${locale}/business-assessment`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/business-assessment`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
+          <a href={`/${locale}/business-assessment`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/business-assessment`) || isActive(`/${locale}/diagnosis`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
             {t('diagnosis')}
           </a>
-          <a href={`/${locale}/careers`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/careers`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
+          <a href={`/${locale}/careers`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/careers`) || isActive(`/${locale}/carreras`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
             {t('talent')}
           </a>
-          <a href={`/${locale}/contact-us`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/contact-us`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
+          <a href={`/${locale}/contact-us`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/contact-us`) || isActive(`/${locale}/contacto`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
             {t('contact')}
           </a>
             </PopoverGroup>
@@ -344,12 +344,12 @@ export default function Navbar() {
         <div className="fixed inset-0 z-50" />
         <DialogPanel className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
           <div className="flex items-center justify-between">
-            <a href={`/${locale}`} className="-m-1.5 p-1.5 flex items-center gap-2">
+            <a href={`/${locale}`} className="-m-1.5 p-1.5 flex items-center gap-1">
               <span className="sr-only">Virtual Cave</span>
               <img
                 alt="Logo"
-                src="/icon/logo.webp"
-                className="h-12 w-auto"
+                src="/icon/favicon.ico"
+                className="h-10 w-auto"
               />
               <span className="text-2xl font-medium text-gray-900">Virtual Cave</span>
             </a>
@@ -365,7 +365,7 @@ export default function Navbar() {
           <div className="mt-6 flow-root">
             <div className="-my-6 divide-y divide-gray-500/10">
               <div className="space-y-2 py-6">
-                <a href={`/${locale}/how-we-help`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/how-we-help`) ? 'underline decoration-color-vc-magenta-deep  underline-offset-10 decoration-2' : ''}`}>
+                <a href={`/${locale}/how-we-help`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/how-we-help`) || isActive(`/${locale}/como-ayudamos`) ? 'underline decoration-vc-magenta-deep  underline-offset-10 decoration-2' : ''}`}>
                     {t('how_we_help')}
                 </a>
 
@@ -375,7 +375,7 @@ export default function Navbar() {
                     <ChevronDownIcon aria-hidden="true" className="size-5 flex-none group-data-open:rotate-180" />
                   </DisclosureButton>
                   <DisclosurePanel className="mt-2 space-y-2">
-                    {[...products, ...callsToAction].map((item) => (
+                    {callsToAction.map((item) => (
                       <DisclosureButton
                         key={item.name}
                         as="a"
@@ -394,7 +394,7 @@ export default function Navbar() {
                     <ChevronDownIcon aria-hidden="true" className="size-5 flex-none group-data-open:rotate-180" />
                   </DisclosureButton>
                   <DisclosurePanel className="mt-2 space-y-2">
-                    {[...products, ...callsToAction].map((item) => (
+                    {callsToActionIdeas.map((item) => (
                       <DisclosureButton
                         key={item.name}
                         as="a"
@@ -413,7 +413,7 @@ export default function Navbar() {
                     <ChevronDownIcon aria-hidden="true" className="size-5 flex-none group-data-open:rotate-180" />
                   </DisclosureButton>
                   <DisclosurePanel className="mt-2 space-y-2">
-                    {[...products, ...callsToAction].map((item) => (
+                    {callsToActionProblems.map((item) => (
                       <DisclosureButton
                         key={item.name}
                         as="a"
@@ -425,13 +425,13 @@ export default function Navbar() {
                     ))}
                   </DisclosurePanel>
                 </Disclosure>
-                <a href={`/${locale}/business-assessment`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/business-assessment`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
+                <a href={`/${locale}/business-assessment`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/business-assessment`) || isActive(`/${locale}/diagnosis`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2' : ''}`}>
                     {t('diagnosis')}
                 </a>
-                <a href={`/${locale}/careers`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/careers`) ? 'underline decoration-vc-magenta-deep  underline-offset-10 decoration-2' : ''}`}>
+                <a href={`/${locale}/careers`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/careers`) || isActive(`/${locale}/carreras`) ? 'underline decoration-vc-magenta-deep  underline-offset-10 decoration-2' : ''}`}>
                     {t('talent')}
                 </a>
-                <a href={`/${locale}/contact-us`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/contact-us`) ? 'underline decoration-vc-magenta-deep  underline-offset-10 decoration-2' : ''}`}>
+                <a href={`/${locale}/contact-us`} className={`-mx-3 block rounded-lg px-3 py-2 text-base/7 font-medium text-gray-900 hover:bg-gray-50 ${isActive(`/${locale}/contact-us`) || isActive(`/${locale}/contacto`) ? 'underline decoration-vc-magenta-deep  underline-offset-10 decoration-2' : ''}`}>
                     {t('contact')}
                 </a>
 
