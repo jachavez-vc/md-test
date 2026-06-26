@@ -1,4 +1,3 @@
-import { ComponentType, SVGProps } from 'react'
 
 interface ServiceItem {
   id: string

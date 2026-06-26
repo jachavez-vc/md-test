@@ -1,11 +1,17 @@
 import {
   ArrowPathIcon,
   ChevronRightIcon,
+  SparklesIcon,
   CloudArrowUpIcon,
   Cog6ToothIcon,
   FingerPrintIcon,
   LockClosedIcon,
   ServerIcon,
+  ArrowUturnLeftIcon,
+  DocumentChartBarIcon,
+  InboxIcon,
+  PencilSquareIcon,
+  TrashIcon,
 } from '@heroicons/react/20/solid'
 import { BoltIcon, CalendarDaysIcon, UsersIcon } from '@heroicons/react/24/outline'
 import { Metadata } from 'next';
@@ -17,6 +23,12 @@ import Features1 from '@/components/sections/feature/Features1';
 import Features2 from '@/components/sections/feature/Features2';
 import Stats1 from '@/components/sections/stats/Stats1';
 import Cta1 from '@/components/sections/cta/Cta1';
+import FeaturesWithTitle from '@/components/sections/feature/FeaturesWithTitle';
+import AlternatingFeatureSection from '@/components/sections/feature/AlternatingFeatureSection';
+import GradientFeatureGrid from '@/components/sections/feature/GradientFeatureGrid';
+import GradientFeatureGridNavy from '@/components/sections/feature/GradientFeatureGridNavy';
+import AlternatingFeatureSectionMagenta from '@/components/sections/feature/AlternatingFeatureSectionMagenta';
+import { DnaCompany } from '@/components/sections/content/DnaCompany';
 
 export async function generateMetadata({
   params,
@@ -27,66 +39,6 @@ export async function generateMetadata({
   return getPageMetadata(locale, 'home');
 }
 
-const primaryFeatures = (t: ReturnType<typeof useTranslations>) => [
-  {
-    name: t('home.features1.label'),
-    description:
-      t('home.features1.description'),
-    href: '#',
-    icon: BoltIcon,
-  },
-  {
-    name: 'Collaborate',
-    description:
-      'Trabajamos de la mano con tu equipo mediante una colaboración cercana y mentoría especializada, aportando conocimiento, acompañamiento estratégico y soporte continuo para potenciar el desarrollo y crecimiento de tus proyectos.',
-    href: '#',
-    icon: UsersIcon,
-  },
-  {
-    name: 'Task scheduling',
-    description:
-      'Automatizamos y programamos tareas clave para optimizar el tiempo, reducir errores operativos y mejorar la eficiencia de tu negocio. Creamos soluciones inteligentes que permiten a tu equipo enfocarse en lo realmente importante.',
-    href: '#',
-    icon: CalendarDaysIcon,
-  },
-]
-const secondaryFeatures = (t: ReturnType<typeof useTranslations>) => [
-  {
-    name: 'Escalabilidad.',
-    description: 'Lorem ipsum, dolor sit amet consectetur adipisicing elit aute id magna.',
-    icon: CloudArrowUpIcon,
-  },
-  {
-    name: 'Evitar bloqueos.',
-    description: 'Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.',
-    icon: LockClosedIcon,
-  },
-  {
-    name: 'Mentorias.',
-    description: 'Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus.',
-    icon: ArrowPathIcon,
-  },
-  {
-    name: 'Trazabilidad.',
-    description: 'Lorem ipsum, dolor sit amet consectetur adipisicing elit aute id magna.',
-    icon: FingerPrintIcon,
-  },
-  {
-    name: 'Alta disponibilidad.',
-    description: 'Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.',
-    icon: Cog6ToothIcon,
-  },
-  {
-    name: 'Resiliencia.',
-    description: 'Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus.',
-    icon: ServerIcon,
-  },
-]
-const stats = (t: ReturnType<typeof useTranslations>) => [
-  { id: 1, name: t('home.stats.uptime'), value: '99.9%' },
-  { id: 2, name: t('home.stats.mttr'), value: '-60%' },
-  { id: 3, name: t('home.stats.response'), value: '15m' },
-]
 
 const getLocalizedPath = (pathname: string, locale: string) => {
   const pathnames = routing.pathnames as Record<string, Record<string, string> | string>;
@@ -101,57 +53,361 @@ const getLocalizedPath = (pathname: string, locale: string) => {
 };
 
 export default function HomePage() {
-  const t = useTranslations();
+  const t = useTranslations('home');
   const locale = useLocale();
+  // Feature items will be populated from translations
+const buildFeatures = (t: (key: string) => string) => [
+  {
+    id: 0,
+    name: 'Escalabilidad',
+    description: 'Descripción de problemas de escalabilidad',
+    icon: featuresIcon[0]?.icon,
+  },
+  {
+    id: 1,
+    name: 'Legacy',
+    description: 'Descripción de legacy',
+    icon: featuresIcon[1]?.icon,
+  },
+  {
+    id: 2,
+    name: 'Falta de observabilidad',
+    description: 'Descripción de falta de observabilidad',
+    icon: featuresIcon[2]?.icon,
+  },
+  {
+    id: 3,
+    name: 'Equipos apagando incendios',
+    description: 'Descripción de equipos apagando incendios',
+    icon: featuresIcon[3]?.icon,
+  },
+  {
+    id: 4,
+    name: 'Costes crecientes',
+    description: 'Descripción de costes crecientes',
+    icon: featuresIcon[4]?.icon,
+  },
+  {
+    id: 5,
+    name: 'Rendimiento',
+    description: 'Descripción de rendimiento',
+    icon: featuresIcon[5]?.icon,
+  },
+]
+
+const featuresIcon = [
+  {
+    id: 1,
+    icon: InboxIcon,
+  },
+  {
+    id: 2,
+    icon: UsersIcon,
+  },
+  {
+    id: 3,
+    icon: TrashIcon,
+  },
+  {
+    id: 4,
+    icon: PencilSquareIcon,
+  },
+  {
+    id: 5,
+    icon: DocumentChartBarIcon,
+  },
+  {
+    id: 6,
+    icon: ArrowUturnLeftIcon,
+  }
+]
+const featureGridData = buildFeatures(t)
+
+const primaryFeatures = (t: ReturnType<typeof useTranslations>) => [
+  {
+    name: t('features1.items.item1.label'),
+    description:
+      t('features1.items.item1.description'),
+    href: '#',
+    icon: BoltIcon,
+  },
+  {
+    name: t('features1.items.item2.label'),
+    description:
+      t('features1.items.item2.description'),
+    href: '#',
+    icon: UsersIcon,
+  },
+  {
+    name: t('features1.items.item3.label'),
+    description:
+      t('features1.items.item3.description'),
+    href: '#',
+    icon: CalendarDaysIcon,
+  },
+]
+const secondaryFeatures = (t: ReturnType<typeof useTranslations>) => [
+  {
+    name: t('features2.items.item1.name'),
+    description: t('features2.items.item1.description'),
+    icon: CloudArrowUpIcon,
+  },
+  {
+    name: t('features2.items.item2.name'),
+    description: t('features2.items.item2.description'),
+    icon: LockClosedIcon,
+  },
+  {
+    name: t('features2.items.item3.name'),
+    description: t('features2.items.item3.description'),
+    icon: ArrowPathIcon,
+  },
+  {
+    name: t('features2.items.item4.name'),
+    description: t('features2.items.item4.description'),
+    icon: FingerPrintIcon,
+  },
+  {
+    name: t('features2.items.item5.name'),
+    description: t('features2.items.item5.description'),
+    icon: Cog6ToothIcon,
+  },
+  {
+    name: t('features2.items.item6.name'),
+    description: t('features2.items.item6.description'),
+    icon: ServerIcon,
+  },
+]
+const stats = (t: ReturnType<typeof useTranslations>) => [
+  { id: 1, name: t('stats.uptime'), value: '99.9%' },
+  { id: 2, name: t('stats.mttr'), value: '-60%' },
+  { id: 3, name: t('stats.response'), value: '15m' },
+]
+
+const features = [
+  {
+    name: 'Push to deploy',
+    description:
+      'Commodo nec sagittis tortor mauris sed. Turpis tortor quis scelerisque diam id accumsan nullam tempus. Pulvinar etiam lacus volutpat eu.',
+    href: '#',
+    icon: CloudArrowUpIcon,
+  },
+  {
+    name: 'SSL certificates',
+    description:
+      'Pellentesque enim a commodo malesuada turpis eleifend risus. Facilisis donec placerat sapien consequat tempor fermentum nibh.',
+    href: '#',
+    icon: LockClosedIcon,
+  },
+  {
+    name: 'Simple queues',
+    description:
+      'Pellentesque sit elit congue ante nec amet. Dolor aenean curabitur viverra suspendisse iaculis eget. Nec mollis placerat ultricies euismod.',
+    href: '#',
+    icon: ArrowPathIcon,
+  },
+]
   const primaryFeaturesData = primaryFeatures(t);
   const secondaryFeaturesData = secondaryFeatures(t);
   const statsData = stats(t);
+  const altFeature2Quote = t('alternatingFeatures.1.quote');
+  const stats1 = [
+    { label: t('dna_company.stats.0.label'), value: t('dna_company.stats.0.value') },
+    { label: t('dna_company.stats.1.label'), value: t('dna_company.stats.1.value') },
+    { label: t('dna_company.stats.2.label'), value: t('dna_company.stats.2.value') },
+  ];
+
+  const featuresSectors = [
+  {
+    name: 'Retail',
+    description: 'Today, Next, and Someday cards allow you to defer your dreams into the future.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2015/01/07/10/57/mall-591337_1280.jpg',
+    imageAlt: 'Green cardstock box containing white, beige, and brown cards.',
+  },
+  {
+    name: 'Fintech',
+    description: 'Each refill pack contains plenty of cards to last you a month of procrastination.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2021/08/06/00/37/stock-trading-6525081_1280.jpg',
+    imageAlt: 'Green cardstock box open with 50 cards inside.',
+  },
+  {
+    name: 'Energia',
+    description: 'Flip a card over to doodle during meetings when you should be listening.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2016/05/19/20/00/osorio-wind-farm-1403824_1280.jpg',
+    imageAlt: 'Detail of white today card, beige next card, and brown someday card with dot grid.',
+  },
+  {
+    name: 'Hoteles',
+    description: 'Subscribe and save on routine refill packs to keep you productive all year long.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2013/04/18/14/39/ship-105596_1280.jpg',
+    imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
+  },
+]
+
+const people = [
+  {
+    name: 'Arquitectura',
+    role: 'Lo esencial para escalar',
+    imageUrl:
+      'https://cdn.pixabay.com/photo/2023/05/18/18/45/building-8003029_1280.jpg',
+    bio: 'Diseño de arquitecturas robustas, escalables y seguras que sostienen el crecimiento de tus sistemas digitales.',
+  },
+  {
+    name: 'Desarrollo',
+    role: 'Código limpio mantenible y escalable',
+    imageUrl:
+      'https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg',
+    bio: 'Hechos para escalar tu negocio con tecnología eficiente y a medida.',
+  },
+  {
+    name: 'DevOps',
+    role: 'Poner en marcha sin sudar',
+    imageUrl:
+      'https://cdn.pixabay.com/photo/2015/02/15/20/03/lens-637558_1280.jpg',
+    bio: 'Optimización de infraestructuras y despliegues automatizados para acelerar entregas, mejorar estabilidad y escalar sin fricciones.',
+  },
+  {
+    name: 'Automatización con IA',
+    role: 'Mejora procesos y aumenta eficiencia',
+    imageUrl:
+      'https://cdn.pixabay.com/photo/2023/10/04/09/44/ai-generated-8293344_1280.jpg',
+    bio: 'Implementamos automatización inteligente e inteligencia artificial para optimizar procesos, reducir costes y multiplicar la eficiencia.',
+  },
+]
+
   return (
     <div className="bg-white">
       <main>
         {/* Hero section */}
         <Hero1 
-          title={t('home.hero.title')}
-          subtitle={t('home.hero.subtitle')}
-          cta={t('home.hero.cta')}
-          cta_secondary={t('home.hero.cta_secondary')}
-          backgroundImage="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2830&q=80&blend=fff&sat=-100&exp=15&blend-mode=overlay"
+          title={t('hero.title')}
+          subtitle={t('hero.subtitle')}
+          cta={t('hero.cta')}
+          cta_secondary={t('hero.cta_secondary')}
+          cta_section="#feature1"
+          //backgroundImage="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2830&q=80&blend=fff&sat=-100&exp=15&blend-mode=overlay"
+         backgroundImage="/img/hero1.webp"
+        />
+
+        <DnaCompany
+                title={t('dna_company.title')}
+                paragraphs={[
+                  t('dna_company.paragraphs.0'),
+                  t('dna_company.paragraphs.1'),
+                  t('dna_company.paragraphs.2'),
+                ]}
+                stats={stats1}
+              />
+
+        <GradientFeatureGridNavy
+            title='Problemas'
+            subtitle='Identificamos los problemas que impiden que tu empresa escale y los resolvemos.'
+            features={featureGridData}
         />
         
+        <div className="bg-white px-6 py-24 sm:py-32 lg:px-8">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl sm:text-center">
+            <h2 className="text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl">
+              Servicios que marcan la diferencia
+            </h2>
+            <p className="mt-6 text-lg/8 text-gray-600">
+              Desde la arquitectura de software hasta la automatización con inteligencia artificial, nuestro equipo de expertos está listo para brindarte soluciones innovadoras y personalizadas.
+            </p>
+          </div>
+          <ul
+            role="list"
+            className="mx-auto mt-20 grid max-w-2xl grid-cols-1 gap-x-6 gap-y-20 sm:grid-cols-2 lg:max-w-4xl lg:gap-x-8 xl:max-w-none"
+          >
+            {people.map((person) => (
+              <li key={person.name} className="flex flex-col gap-6 xl:flex-row">
+                <img
+                  alt=""
+                  src={person.imageUrl}
+                  className="aspect-4/5 w-52 flex-none rounded-2xl object-cover outline-1 -outline-offset-1 outline-black/5"
+                />
+                <div className="flex-auto">
+                  <h3 className="text-lg/8 font-semibold tracking-tight text-gray-900">{person.name}</h3>
+                  <p className="text-base/7 text-gray-600">{person.role}</p>
+                  <p className="mt-6 text-base/7 text-gray-600">{person.bio}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
 
-        {/* Feature section */}
-        <Features1
-          label={t('home.features1.label')}
-          title={t('home.features1.title')}
-          description={t('home.features1.description')}
-          learn_more={t('home.features1.learn_more')}
-          features={primaryFeaturesData}
+        <AlternatingFeatureSectionMagenta
+          title='Entiende mejor tus necesidades'
+          description={t('alternatingFeatures.1.description')}
+          cta_text={t('alternatingFeatures.1.cta_text')}
+          cta_href="#"
+          quote={altFeature2Quote}
+          image_url="https://cdn.pixabay.com/photo/2020/05/31/19/53/light-bulb-5244001_1280.jpg"
+          image_alt="Customer profile user interface"
+          icon={SparklesIcon}
+          imagePosition="left"
         />
 
         {/* Feature section */}
         <Features2
-          label={t('home.features2.label')}
-          title={t('home.features2.title')}
-          description={t('home.features2.description')}
+          label={t('features2.label')}
+          title={t('features2.title')}
+          description={t('features2.description')}
           features={secondaryFeaturesData}
         />
 
+
+        <div className="bg-vc-navy">
+          <div className="mx-auto max-w-2xl px-4 py-24 sm:px-6 sm:py-32 lg:max-w-7xl lg:px-8">
+            <div className="max-w-3xl">
+              <h2 id="features-heading" className="font-medium text-white">
+                Sectores
+              </h2>
+              <p className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">Experiencia en los siguientes sectores</p>
+              <p className="mt-4 text-gray-300">
+                A lo largo de los años, hemos trabajado con empresas de diversos sectores, ayudándolas a superar desafíos tecnológicos y a escalar sus operaciones de manera eficiente.
+              </p>
+            </div>
+
+            <div className="mt-11 grid grid-cols-1 items-start gap-x-6 gap-y-16 sm:mt-16 sm:grid-cols-2 lg:grid-cols-4 lg:gap-x-8">
+              {featuresSectors.map((feature) => (
+                <div key={feature.name} className="flex flex-col-reverse">
+                  <div className="mt-6">
+                    <h3 className="text-sm font-medium text-white">{feature.name}</h3>
+                    <p className="mt-2 text-sm text-gray-300">{feature.description}</p>
+                  </div>
+                  <img
+                    alt={feature.imageAlt}
+                    src={feature.imageSrc}
+                    className="aspect-square w-full rounded-lg bg-gray-100 object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+        
+        
+
         {/* Stats */}
+        {/*
         <Stats1
-          label={t('home.stats.label')}
-          title={t('home.stats.title')}
-          description={t('home.stats.description')}
+          label={t('stats.label')}
+          title={t('stats.title')}
+          description={t('stats.description')}
           stats={statsData}
         />
+        */}
 
         {/* CTA section */}
         <Cta1
-          title={t('home.cta.title')}
-          description={t('home.cta.description')}
-          button={t('home.cta.button')}
+          title={t('cta1.title')}
+          description={t('cta1.description')}
+          button={t('cta1.button')}
           button_href={getLocalizedPath('/contact-us', locale)}
-          secondary={t('home.cta.secondary')}
-          secondary_href="#"
+          secondary={t('cta1.secondary')}
+          secondary_href={getLocalizedPath('/problems', locale)}
         />
       </main>
 

@@ -2,36 +2,176 @@
   "nav": {
     "how_we_help": "Como ayudamos",
     "success_stories": "Casos de éxito",
+    "item_success_stories": {
+      "scalability": {
+        "name": "Retail",
+        "detail": "Aumento de ventas, redujo las roturas de stock y mejoró significativamente la experiencia del cliente, logrando mayor fidelización y repetición de compra"
+      },
+      "legacy": {
+        "name": "Hoteles",
+        "detail": "Ofrecer recomendaciones y servicios adaptados a cada huésped. Como resultado, incrementó la satisfacción del cliente y elevó un 15% la tasa de repetición de reservas."
+      },
+      "downtime": {
+        "name": "Fintech",
+        "detail": "Aumentó un 40% la aprobación de créditos y redujo los impagos gracias a una mejor segmentación del riesgo."
+      },
+      "performance": {
+        "name": "Energia",
+        "detail": "Prever picos de demanda y ajustar la distribución en tiempo real. La empresa logró reducir pérdidas energéticas y mejorar la eficiencia operativa en un 20%."
+      }
+    },
+    "cta_success_stories": {
+      "how": "¿Cómo lo hacemos?",
+      "contact": "Contactanos",
+      "all": "Todos los casos"
+    },
     "ideas": "Ideas",
+    "item_ideas": {
+      "entry1": {
+        "name": "Entrada blog 1",
+        "detail": "Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura."
+      },
+      "entry2": {
+        "name": "Entrada blog 2",
+        "detail": "Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia."
+      },
+      "entry3": {
+        "name": "Entrada blog 3",
+        "detail": "Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos."
+      },
+      "entry4": {
+        "name": "Entrada blog 4",
+        "detail": "Tu sistema está basado en tecnología obsoleta. Mantenerlo es costoso y limita la innovación."
+      }
+    },
+    "cta_ideas": {
+      "how": "¿Cómo lo hacemos?",
+      "contact": "Contactanos",
+      "all": "Todas las ideas"
+    },
     "problems": "Problemas",
+    "item_problems": {
+      "problem1": {
+        "name": "Equipo apagando fuegos",
+        "detail": "Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura."
+      },
+      "problem2": {
+        "name": "Falta de visibilidad",
+        "detail": "Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia."
+      },
+      "problem3": {
+        "name": "Coste de cambios",
+        "detail": "Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos."
+      },
+      "problem4": {
+        "name": "Planificación a largo plazo",
+        "detail": "Tu sistema está basado en tecnología obsoleta. Mantenerlo es costoso y limita la innovación."
+      }
+    },
+    "cta_problems": {
+      "how": "¿Cómo lo hacemos?",
+      "contact": "Contactanos",
+      "all": "Ver todos"
+    },
     "diagnosis": "Diagnóstico",
     "talent": "Talento",
-    "contact": "Contacto",
-
-    "home": "Inicio",
-    "contactt": "Contacto",
-    "about": "Nosotros",
-    "landing": "Landing"
+    "contact": "Contacto"
   },
   "home": {
     "title": "Bienvenido",
     "description": "Esta es la página de inicio.",
     "hero": {
-      "title": "Tu sistema falla cuando más lo necesitas",
-      "subtitle": "Y cada minuto te cuesta dinero, clientes y confianza. Ayudamos a empresas a escalar sin drama técnico.",
+      "title": "¿Tu software falla cuando más lo necesitas?",
+      "subtitle": "Cada minuto te cuesta dinero, clientes y confianza. Ayudamos a empresas a escalar sin drama técnico.",
       "cta": "Hablemos",
       "cta_secondary": "Saber más"
     },
+    "dna_company": {
+      "title": "ADN Virtual Cave",
+      "paragraphs": [
+        "Virtual Cave es una consultora boutique IT con foco en software, cloud, DevOps, observabilidad, IA aplicada y management técnico. El común denominador no es la tecnología: es el tipo de problema que resolvemos.",
+        "Nos llaman cuando crecer da miedo, cuando producción manda demasiado o cuando el legacy lleva años cobrando intereses. No vendemos discurso aspiracional. Vendemos criterio, ejecución y capacidad para dejar una base más sólida que la que encontramos.",
+        "Si tu sistema ya está condicionando decisiones, conversemos."
+      ],
+      "stats": [
+        {
+          "label": "Años de experiencia.",
+          "value": "10+"
+        },
+        {
+          "label": "Profesionales en el equipo.",
+          "value": "70+"
+        },
+        {
+          "label": "Especialización en alta disponibilidad.",
+          "value": "Soluciones"
+        }
+      ]
+    },
+    "alternatingFeatures": [
+      {
+        "title": "Mantente al tanto del soporte al cliente",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Comenzar",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      },
+      {
+        "title": "",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Comenzar",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      }
+    ],
     "features1": {
-      "label": "Diferenciador operativo",
-      "title": "La mayoría detecta el problema tarde.",
+      "label": "Importante",
+      "title": "La mayoría de las empresas detecta el problema demasiado tarde.",
       "description": "La observabilidad no se presenta como monitorización. Se presenta como control real de la operación para detectar degradación, entender causas y actuar antes de que el negocio lo note.",
-      "learn_more": "Saber más"
+      "learn_more": "Saber más",
+      "items": {
+        "item1": {
+          "label": "Diferenciador operativo",
+          "description": "La observabilidad no se presenta como monitorización. Se presenta como control real de la operación para detectar degradación, entender causas y actuar antes de que el negocio lo note."
+        },
+        "item2": {
+          "label": "Colaborar",
+          "description": "Trabajamos de la mano con tu equipo mediante una colaboración cercana y mentoría especializada, aportando conocimiento, acompañamiento estratégico y soporte continuo para potenciar el desarrollo y crecimiento de tus proyectos."
+        },
+        "item3": {
+          "label": "Programación de tareas",
+          "description": "Automatizamos y programamos tareas clave para optimizar el tiempo, reducir errores operativos y mejorar la eficiencia de tu negocio. Creamos soluciones inteligentes que permiten a tu equipo centrarse en lo que realmente importa."
+        }
+      }
     },
     "features2": {
-      "label": "Somos lo que necesitas",
-      "title": "No tienes un problema de tecnología. Tienes un problema de crecimiento bloqueado",
-      "description": "Estamos listos para desafíos complejos y soluciones que cambian el juego."
+      "label": "Este es el enfoque que nos define",
+      "title": "La mayoría detecta el problema demasiado tarde.",
+      "description": "Trabajamos de la mano con tu equipo mediante una colaboración cercana y mentoría especializada, aportando conocimiento, acompañamiento estratégico y soporte continuo para potenciar el desarrollo y crecimiento de tus proyectos.",
+      "items": {
+        "item1": {
+          "name": "Colaborar.",
+          "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit aute id magna."
+        },
+        "item2": {
+          "name": "Evitar bloqueos.",
+          "description": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo."
+        },
+        "item3": {
+          "name": "Mentorias.",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus."
+        },
+        "item4": {
+          "name": "Trazabilidad.",
+          "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit aute id magna."
+        },
+        "item5": {
+          "name": "Alta disponibilidad.",
+          "description": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo."
+        },
+        "item6": {
+          "name": "Resiliencia.",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus."
+        }
+      }
     },
     "stats": {
       "label": "Diferenciador",
@@ -41,7 +181,7 @@
       "mttr": "MTTR",
       "response": "Response"
     },
-    "cta": {
+    "cta1": {
       "title": "Si tu tecnología está frenando al negocio, ya no necesitas más ruido.",
       "description": "Necesitas un diagnóstico honesto, una ruta viable y un equipo que ya haya pasado por escenarios parecidos.",
       "button": "Hablemos",
@@ -87,26 +227,26 @@
     "description": "Aprende más sobre nuestra aplicación."
   },
   "allCases": {
-    "title": "Transformaciones Reales",
-    "description": "Casos donde ingeniería profunda cambió el juego. Datos, contexto, decisiones tomadas.",
+    "title": "Sectores en los que ayudamos",
+    "description": "Casos de éxito donde ingeniería profunda cambió el juego. Datos, contexto, decisiones tomadas.",
     "cases": {
       "scalability": {
-        "name": "No escala",
+        "name": "Retail",
         "detail": "Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.",
         "cta": "Ver más"
       },
       "downtime": {
-        "name": "Caidas en producción",
+        "name": "Hoteles",
         "detail": "Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.",
         "cta": "Ver más"
       },
       "performance": {
-        "name": "Rendimiento",
+        "name": "Fintech",
         "detail": "Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.",
         "cta": "Ver más"
       },
       "legacy": {
-        "name": "Legacy",
+        "name": "Energia",
         "detail": "Tu sistema está basado en tecnología obsoleta. Mantenerlo es costoso y limita la innovación.",
         "cta": "Ver más"
       }
@@ -169,71 +309,69 @@
     "description": "Conoce los casos de éxito de nuestros clientes."
   },
   "howWeHelp": {
-    "title": "Cómo ayudamos",
-    "description": "Descubre cómo podemos ayudarte a lograr tus objetivos.",
     "hero": {
-      "title": "Cómo te ayudamos",
+      "title": "¿Cómo ayudamos?",
       "description": "Ayudamos a empresas a resolver sus desafíos técnicos más complejos.",
       "cta_button": "Hablanos de tu caso",
-      "cta_link": "#",
-      "secondary_link": "#",
       "secondary_text": "Saber más"
     },
-    "no_tasks_label": "No ejecutamos tareas",
-    "intervention_protocol": "Protocolo de intervención",
-    "cards": [
-      {
-        "id": 1,
-        "label": "Performance",
-        "title": "Arquitectura y Desarrollo Software",
-        "description": "Especialistas en diseño de APIs y entornos de microservicios que escalan sin límite. Plataformas capaces de absorber demanda real."
-      },
-      {
-        "id": 2,
-        "label": "Releases",
-        "title": "DevOps y SRE",
-        "description": "Automatización de infraestructura y entrega continua para bajar el time to market."
-      },
-      {
-        "id": 3,
-        "label": "Seguridad y compliance",
-        "title": "Cloud Computing",
-        "description": "Optimización de recursos para garantizar eficiencia y ahorro de costes."
-      },
-      {
-        "id": 4,
-        "label": "Impacto",
-        "title": "Inteligencia Artificial",
-        "description": "Automatización de flujos con herramientas basadas en IA. Integración de RAGs con conocimiento interno de la empresa."
-      }
-    ],
-    "approach": "Nuestro enfoque",
-    "timeline": [
-      {
-        "id": 1,
-        "step": "Paso 1",
-        "name": "Observabilidad",
-        "description": "Instrumentamos tu sistema para ver qué realmente pasa."
-      },
-      {
-        "id": 2,
-        "step": "Paso 2",
-        "name": "Medición",
-        "description": "Baselines claros antes de cualquier cambio."
-      },
-      {
-        "id": 3,
-        "step": "Paso 3",
-        "name": "Experimentación",
-        "description": "Cambios pequeños, validados, sin arriesgar producción."
-      },
-      {
-        "id": 4,
-        "step": "Paso 4",
-        "name": "Evidencia",
-        "description": "Decisiones basadas en datos, no en intuición."
-      }
-    ],
+    "servicesBento": {
+      "no_tasks_label": "No ejecutamos tareas",
+      "intervention_protocol": "Protocolo de intervención",
+      "cards": [
+          {
+            "id": 1,
+            "label": "Performance",
+            "title": "Arquitectura y Desarrollo Software",
+            "description": "Especialistas en diseño de APIs y entornos de microservicios que escalan sin límite. Plataformas capaces de absorber demanda real."
+          },
+          {
+            "id": 2,
+            "label": "Releases",
+            "title": "DevOps y SRE",
+            "description": "Automatización de infraestructura y entrega continua para bajar el time to market."
+          },
+          {
+            "id": 3,
+            "label": "Seguridad y compliance",
+            "title": "Cloud Computing",
+            "description": "Optimización de recursos para garantizar eficiencia y ahorro de costes."
+          },
+          {
+            "id": 4,
+            "label": "Impacto",
+            "title": "Inteligencia Artificial",
+            "description": "Automatización de flujos con herramientas basadas en IA. Integración de RAGs con conocimiento interno de la empresa."
+          }
+      ]
+    },
+    "timeline":{
+      "approach": "Nuestro enfoque",
+      "item1": {
+          "id": 1,
+          "step": "Paso 1",
+          "name": "Observabilidad",
+          "description": "Instrumentamos tu sistema para ver qué realmente pasa."
+        },
+      "item2":{
+          "id": 2,
+          "step": "Paso 2",
+          "name": "Medición",
+          "description": "Baselines claros antes de cualquier cambio."
+        },
+      "item3":  {
+          "id": 3,
+          "step": "Paso 3",
+          "name": "Experimentación",
+          "description": "Cambios pequeños, validados, sin arriesgar producción."
+        },
+      "item4": {
+          "id": 4,
+          "step": "Paso 4",
+          "name": "Evidencia",
+          "description": "Decisiones basadas en datos, no en intuición."
+        }
+    },
     "dna_company": {
       "title": "ADN Virtual Cave",
       "paragraphs": [
@@ -261,14 +399,12 @@
         "label": "Casos",
         "title": "Arquitectura y desarrollo",
         "buttonText": "Ver casos",
-        "buttonHref": "#",
         "titleColor": "text-white"
       },
       {
         "label": "Ver casos",
         "title": "Devops y SRE",
         "buttonText": "Ver casos",
-        "buttonHref": "#",
         "titleColor": "text-vc-white"
       }
     ],
@@ -537,6 +673,7 @@
       "automation": "Automatización",
       "commerce": "Comercio",
       "insights": "Perspectivas",
+      "solutions": "Soluciones",
 
       "how_we_help": "Como ayudamos",
       "success_stories": "Casos de éxito",
@@ -548,12 +685,12 @@
     },
     "services": {
       "title": "Servicios",
-        "architecture": "Arquitectura",
-        "development": "Desarrollo",
-        "devops": "DevOps",
-        "architecture_cloud": "Arquitectura en la nube",
-        "ia_automation": "IA y automatización",
-        "observability": "Observabilidad"
+      "architecture": "Arquitectura",
+      "development": "Desarrollo",
+      "devops": "DevOps",
+      "architecture_cloud": "Arquitectura en la nube",
+      "ia_automation": "IA y automatización",
+      "observability": "Observabilidad"
     },
     "support": {
       "submit_ticket": "Enviar ticket",
@@ -578,6 +715,6 @@
       "address": "Carrer Licorers, 39, 07141 Es Figueral - Can Farineta, Illes Balears, España",
       "linkedin": "LinkedIn"
     },
-    "copyright": "2026 Virtual Cave. Todos los derechos reservados."
+    "copyright": "2026 Virtual Cave SL. Todos los derechos reservados."
   }
 }

@@ -20,7 +20,7 @@ export default function Features2({
   features,
 }: Features2Props) {
   return (
-    <div className="mt-32 sm:mt-56">
+    <div className="bg-white py-24 sm:py-32 lg:py-40">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl sm:text-center">
           <h2 className="text-base/7 font-semibold text-vc-magenta-deep">{label}</h2>

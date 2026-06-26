@@ -13,6 +13,7 @@ interface Features1Props {
   description: string
   learn_more: string
   features: Feature[]
+  idLearnMore?: string
 }
 
 export default function Features1({
@@ -21,9 +22,10 @@ export default function Features1({
   description,
   learn_more,
   features,
+  idLearnMore
 }: Features1Props) {
   return (
-    <div className="mx-auto mt-32 max-w-7xl px-6 sm:mt-56 lg:px-8">
+    <div id={idLearnMore} className="mx-auto mt-32 max-w-7xl px-6 sm:mt-56 lg:px-8 scroll-mt-20">
       <div className="mx-auto max-w-2xl lg:text-center">
         <h2 className="text-base/7 font-semibold text-vc-magenta-deep">{label}</h2>
         <p className="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl lg:text-balance">

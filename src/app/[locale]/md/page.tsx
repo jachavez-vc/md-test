@@ -12,7 +12,7 @@ export default async function Page() {
        <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center lg:max-w-none mb-8 pt-16">
             <h2 className="text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl">
-              Markdown Example from disk
+              Validación de logs en tests con JUnit 5, Spring Boot y Logback (ListAppender)
             </h2>
             <p className="mt-2 text-lg/8 text-gray-600"></p>
           </div>

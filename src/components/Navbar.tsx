@@ -24,100 +24,6 @@ import {
 } from '@heroicons/react/24/outline'
 import { ChevronDownIcon, PhoneIcon, PlayCircleIcon, RectangleGroupIcon } from '@heroicons/react/20/solid'
 
-const products = [
-  {
-    name: 'No escala',
-    description: 'Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.',
-    href: 'scalability-solutions',
-    icon: ChartPieIcon,
-  },
-  {
-    name: 'Caídas en producción',
-    description: 'Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.',
-    href: 'outages',
-    icon: CursorArrowRaysIcon,
-  },
-  { name: 'Rendimiento', 
-    description: 'Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.', 
-    href: '#', 
-    icon: FingerPrintIcon 
-  },
-  {
-    name: 'Legacy',
-    description: 'Tu plataforma antigua no puede innovar. Todo toma meses. Los desarrolladores viven frustrados. El negocio espera.',
-    href: '#',
-    icon: SquaresPlusIcon,
-  },
-]
-const callsToAction = [
-  { name: '¿Cómo lo hacemos?', href: 'how-we-help', icon: PlayCircleIcon },
-  { name: 'Contactar con ventas', href: 'contact-us', icon: PhoneIcon },
-  { name: 'Todos los casos', href: 'all-cases', icon: RectangleGroupIcon },
-]
-
-const ideas = [
-  {
-    name: 'Entrada blog 1',
-    description: 'Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.',
-    href: '#',
-    icon: ChartPieIcon,
-  },
-  {
-    name: 'Entrada blog 2',
-    description: 'Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.',
-    href: '#',
-    icon: CursorArrowRaysIcon,
-  },
-  { name: 'Entrada blog 3', 
-    description: 'Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.', 
-    href: '#', 
-    icon: FingerPrintIcon 
-  },
-  {
-    name: 'Entrada blog 4',
-    description: 'Tu plataforma antigua no puede innovar. Todo toma meses. Los desarrolladores viven frustrados. El negocio espera.',
-    href: '#',
-    icon: SquaresPlusIcon,
-  },
-];
-
-const callsToActionIdeas = [
-  { name: '¿Cómo lo hacemos?', href: 'how-we-help', icon: PlayCircleIcon },
-  { name: 'Contactar con ventas', href: 'contact-us', icon: PhoneIcon },
-  { name: 'Ver todas', href: 'blog', icon: RectangleGroupIcon },
-]
-
-const problems = [
-  {
-    name: 'Equipo apagando fuegos',
-    description: 'Añades servidores y la performance sigue igual. Tu monolito acoplado es el cuello de botella, no la infraestructura.',
-    href: '#',
-    icon: ChartPieIcon,
-  },
-  {
-    name: 'Falta de visibilidad',
-    description: 'Downtime no planeado. Sobrecargas. Errores en cascada que derriban todo. Tu sistema no tiene resiliencia.',
-    href: '#',
-    icon: CursorArrowRaysIcon,
-  },
-  { name: 'Coste de cambios', 
-    description: 'Los usuarios ven lag. La experiencia es frustrante. Abandonan antes de convertir. Tu latencia es una fuga de ingresos.', 
-    href: '#', 
-    icon: FingerPrintIcon 
-  },
-  {
-    name: 'Planificación a largo plazo',
-    description: 'Tu plataforma antigua no puede innovar. Todo toma meses. Los desarrolladores viven frustrados. El negocio espera.',
-    href: '#',
-    icon: SquaresPlusIcon,
-  },
-]
-const callsToActionProblems = [
-  { name: '¿Cómo lo hacemos?', href: 'how-we-help', icon: PlayCircleIcon },
-  { name: 'Contactar con ventas', href: 'contact-us', icon: PhoneIcon },
-  { name: 'Ver todos', href: 'problems', icon: RectangleGroupIcon },
-]
-
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const locale = useLocale()
@@ -133,6 +39,124 @@ export default function Navbar() {
   const isActive = (href: string): boolean => {
     return pathname === href
   }
+
+  const successHistories = [
+  {
+    name: t('item_success_stories.scalability.name'),
+    description: t('item_success_stories.scalability.detail'),
+    href: 'scalability-solutions',
+    icon: ChartPieIcon,
+  },
+  {
+    name: t('item_success_stories.legacy.name'),
+    description: t('item_success_stories.legacy.detail'),
+    href: '#',
+    icon: SquaresPlusIcon,
+  },
+  {
+    name: t('item_success_stories.downtime.name'),
+    description: t('item_success_stories.downtime.detail'),
+    href: 'outages',
+    icon: CursorArrowRaysIcon,
+  },
+  { name: t('item_success_stories.performance.name'), 
+    description: t('item_success_stories.performance.detail'), 
+    href: '#', 
+    icon: FingerPrintIcon 
+  }
+]
+
+const callsToAction = [
+  { name: t('cta_success_stories.how'), href: 'how-we-help', icon: PlayCircleIcon },
+  { name: t('cta_success_stories.contact'), href: 'contact-us', icon: PhoneIcon },
+  { name: t('cta_success_stories.all'), href: 'all-cases', icon: RectangleGroupIcon },
+]
+
+const ideas = [
+  {
+    name: t('item_ideas.entry1.name'),
+    description: t('item_ideas.entry1.detail'),
+    href: '#',
+    icon: ChartPieIcon,
+  },
+  {
+    name: t('item_ideas.entry2.name'),
+    description: t('item_ideas.entry2.detail'),
+    href: '#',
+    icon: CursorArrowRaysIcon,
+  },
+  { name: t('item_ideas.entry3.name'), 
+    description: t('item_ideas.entry3.detail'), 
+    href: '#', 
+    icon: FingerPrintIcon 
+  },
+  {
+    name: t('item_ideas.entry4.name'),
+    description: t('item_ideas.entry4.detail'),
+    href: '#',
+    icon: SquaresPlusIcon,
+  },
+];
+
+const callsToActionIdeas = [
+  { name: t('cta_ideas.how'), href: 'how-we-help', icon: PlayCircleIcon },
+  { name: t('cta_ideas.contact'), href: 'contact-us', icon: PhoneIcon },
+  { name: t('cta_ideas.all'), href: 'blog', icon: RectangleGroupIcon },
+]
+
+const problems = [
+  /*{
+    name: t('item_problems.problem1.name'),
+    description: t('item_problems.problem1.detail'),
+    href: '#',
+    icon: ChartPieIcon,
+  },
+  {
+    name: t('item_problems.problem2.name'),
+    description: t('item_problems.problem2.detail'),
+    href: '#',
+    icon: CursorArrowRaysIcon,
+  },
+  { name: t('item_problems.problem3.name'), 
+    description: t('item_problems.problem3.detail'), 
+    href: '#', 
+    icon: FingerPrintIcon 
+  },
+  {
+    name: t('item_problems.problem4.name'),
+    description: t('item_problems.problem4.detail'),
+    href: '#',
+    icon: SquaresPlusIcon,
+  },*/
+  {
+    name: t('item_success_stories.scalability.name'),
+    description: t('item_success_stories.scalability.detail'),
+    href: 'scalability-solutions',
+    icon: ChartPieIcon,
+  },
+  {
+    name: t('item_success_stories.downtime.name'),
+    description: t('item_success_stories.downtime.detail'),
+    href: 'outages',
+    icon: CursorArrowRaysIcon,
+  },
+  { name: t('item_success_stories.performance.name'), 
+    description: t('item_success_stories.performance.detail'), 
+    href: '#', 
+    icon: FingerPrintIcon 
+  },
+  {
+    name: t('item_success_stories.legacy.name'),
+    description: t('item_success_stories.legacy.detail'),
+    href: '#',
+    icon: SquaresPlusIcon,
+  },
+]
+const callsToActionProblems = [
+  { name: t('cta_problems.how'), href: 'how-we-help', icon: PlayCircleIcon },
+  { name: t('cta_problems.contact'), href: 'contact-us', icon: PhoneIcon },
+  { name: t('cta_problems.all'), href: 'problems', icon: RectangleGroupIcon },
+]
 
   return (
     <header className="fixed top-0 left-0 w-full isolate z-50 bg-white shadow-sm h-20">
@@ -178,7 +202,7 @@ export default function Navbar() {
                   <div aria-hidden="true" className="absolute inset-0 top-1/2 bg-white shadow-lg ring-1 ring-gray-900/5" />
                   <div className="relative bg-white">
                     <div className="mx-auto grid max-w-7xl grid-cols-4 gap-x-4 px-6 py-10 lg:px-8 xl:gap-x-8">
-                      {products.map((item) => (
+                      {successHistories.map((item) => (
                         <div key={item.name} className="group relative rounded-lg p-6 text-sm/6 hover:bg-gray-50">
                           <div className="flex size-11 items-center justify-center rounded-lg bg-gray-50 group-hover:bg-white">
                             <item.icon aria-hidden="true" className="size-6 text-gray-600 group-hover:text-vc-magenta-primary" />
@@ -198,9 +222,9 @@ export default function Navbar() {
                             <a
                               key={item.name}
                               href={item.href}
-                              className="flex items-center justify-center gap-x-2.5 p-3 text-sm/6 font-medium text-gray-900 hover:bg-gray-100"
+                              className="flex items-center justify-center gap-x-2.5 p-3 text-sm/6 font-medium text-gray-900 hover:bg-vc-magenta-primary hover:text-white"
                             >
-                              <item.icon aria-hidden="true" className="size-5 flex-none text-gray-400" />
+                              <item.icon aria-hidden="true" className="size-5 flex-none" />
                               {item.name}
                             </a>
                           ))}
@@ -245,9 +269,9 @@ export default function Navbar() {
                             <a
                               key={item.name}
                               href={item.href}
-                              className="flex items-center justify-center gap-x-2.5 p-3 text-sm/6 font-medium text-gray-900 hover:bg-gray-100"
+                              className="flex items-center justify-center gap-x-2.5 p-3 text-sm/6 font-medium text-gray-900 hover:bg-vc-magenta-primary hover:text-white"
                             >
-                              <item.icon aria-hidden="true" className="size-5 flex-none text-gray-400" />
+                              <item.icon aria-hidden="true" className="size-5 flex-none" />
                               {item.name}
                             </a>
                           ))}
@@ -292,9 +316,9 @@ export default function Navbar() {
                             <a
                               key={item.name}
                               href={item.href}
-                              className="flex items-center justify-center gap-x-2.5 p-3 text-sm/6 font-medium text-gray-900 hover:bg-gray-100"
+                              className="flex items-center justify-center gap-x-2.5 p-3 text-sm/6 font-medium text-gray-900 hover:bg-vc-magenta-primary hover:text-white"
                             >
-                              <item.icon aria-hidden="true" className="size-5 flex-none text-gray-400" />
+                              <item.icon aria-hidden="true" className="size-5 flex-none" />
                               {item.name}
                             </a>
                           ))}

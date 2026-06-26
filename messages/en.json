@@ -2,16 +2,80 @@
   "nav": {
     "how_we_help": "How We Help",
     "success_stories": "Success Stories",
+    "item_success_stories": {
+      "scalability": {
+        "name": "No scale",
+        "detail": "You add servers and performance remains the same. Your tightly coupled monolith is the bottleneck, not the infrastructure."
+      },
+      "downtime": {
+        "name": "Production downtime",
+        "detail": "Unplanned downtime. Overloads. Cascading errors that bring everything down. Your system lacks resilience."
+      },
+      "performance": {
+        "name": "Performance",
+        "detail": "Users experience lag. The experience is frustrating. They leave before converting. Your latency is a revenue leak."
+      },
+      "legacy": {
+        "name": "Legacy",
+        "detail": "Your system is based on outdated technology. Maintaining it is costly and limits innovation."
+      }
+    },
+    "cta_success_stories": {
+      "how": "How we do it?",
+      "contact": "Contact us",
+      "all": "All cases"
+    },
     "ideas": "Ideas",
+    "item_ideas": {
+      "entry1": {
+        "name": "Blog entry 1",
+        "detail": "You add servers and performance remains the same. Your tightly coupled monolith is the bottleneck, not the infrastructure."
+      },
+      "entry2": {
+        "name": "Blog entry 2",
+        "detail": "Unplanned downtime. Overloads. Cascading errors that bring everything down. Your system lacks resilience."
+      },
+      "entry3": {
+        "name": "Blog entry 3",
+        "detail": "Users experience lag. The experience is frustrating. They leave before converting. Your latency is a revenue leak."
+      },
+      "entry4": {
+        "name": "Blog entry 4",
+        "detail": "Your system is based on outdated technology. Maintaining it is costly and limits innovation."
+      }
+    },
+    "cta_ideas": {
+      "how": "How we do it?",
+      "contact": "Contact us",
+      "all": "All ideas"
+    },
     "problems": "Problems",
+    "item_problems": {
+      "problem1": {
+        "name": "Firefighting team",
+        "detail": "You add servers and performance remains the same. Your tightly coupled monolith is the bottleneck, not the infrastructure."
+      },
+      "problem2": {
+        "name": "Lack of visibility",
+        "detail": "Unplanned downtime. Overloads. Cascading errors that bring everything down. Your system lacks resilience."
+      },
+      "problem3": {
+        "name": "Cost of changes",
+        "detail": "Users experience lag. The experience is frustrating. They leave before converting. Your latency is a revenue leak."
+      },
+      "problem4": {
+        "name": "Long-term planning",
+        "detail": "Your system is based on outdated technology. Maintaining it is costly and limits innovation."
+      }
+    },
+    "cta_problems": {
+      "how": "How we do it?",
+      "contact": "Contact us",
+      "all": "See all"
+    },
     "diagnosis": "Diagnosis",
     "talent": "Careers",
-    "contact": "Contact",
-
-    "home": "Home",
-    "contactt": "Contact",
-    "about": "About",
-    "landing": "Landing"
+    "contact": "Contact"
   },
   "home": {
     "title": "Welcome",
@@ -22,16 +86,92 @@
       "cta": "Let's talk",
       "cta_secondary": "Learn more"
     },
+    "dna_company": {
+      "title": "Virtual Cave DNA",
+      "paragraphs": [
+        "Virtual Cave is a boutique IT consulting firm focused on software, cloud, DevOps, observability, applied AI and technical management. The common denominator is not the technology: it's the type of problem we solve.",
+        "We're called when growing is scary, when production is demanding too much, or when legacy has been accruing interest for years. We don't sell aspirational discourse. We sell judgment, execution and the ability to leave a more solid foundation than what we found.",
+        "If your system is already conditioning decisions, let's talk."
+      ],
+      "stats": [
+        {
+          "label": "Years of experience.",
+          "value": "10+"
+        },
+        {
+          "label": "Professionals on the team.",
+          "value": "70+"
+        },
+        {
+          "label": "Specialization in high availability.",
+          "value": "Solutions"
+        }
+      ]
+    },
+    "alternatingFeatures": [
+      {
+        "title": "Mantente al tanto del soporte al cliente",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Comenzar",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      },
+      {
+        "title": "Entiende mejor a tus clientes",
+        "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
+        "cta_text": "Comenzar",
+        "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
+      }
+    ],
     "features1": {
-      "label": "Operational differentiator",
-      "title": "Most detect the problem too late.",
+      "label": "Important",
+      "title": "Most companies detect the problem too late.",
       "description": "Observability is not presented as monitoring. It is presented as real control of operations to detect degradation, understand causes and act before the business notices.",
-      "learn_more": "Learn more"
+      "learn_more": "Learn more",
+      "items": {
+        "item1": {
+          "label": "Operational differentiator",
+          "description": "Observability is not presented as monitoring. It is presented as real control of operations to detect degradation, understand causes and act before the business notices."
+        },
+        "item2": {
+          "label": "Collaborate",
+          "description": "We work hand in hand with your team through close collaboration and specialized mentorship, providing knowledge, strategic guidance, and continuous support to enhance the development and growth of your projects."
+        },
+        "item3": {
+          "label": "Task scheduling",
+          "description": "We automate and schedule key tasks to optimize time, reduce operational errors, and improve your business efficiency. We create intelligent solutions that allow your team to focus on what really matters."
+        }
+      }
     },
     "features2": {
-      "label": "We are what you need",
-      "title": "You don't have a technology problem. You have a growth problem blocked by technology.",
-      "description": "We are ready for complex challenges and game-changing solutions."
+      "label": "Collaborate with your team",
+      "title": "Most companies detect the problem too late.",
+      "description": "We work hand in hand with your team through close collaboration and specialized mentorship, providing knowledge, strategic guidance, and continuous support to enhance the development and growth of your projects.",
+      "items": {
+        "item1": {
+          "name": "Collaborate.",
+          "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit aute id magna. EN"
+        },
+        "item2": {
+          "name": "Avoid blockers.",
+          "description": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. EN"
+        },
+        "item3": {
+          "name": "Mentorship.",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. EN"
+        },
+        "item4": {
+          "name": "Traceability.",
+          "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit aute id magna. EN"
+        },
+        "item5": {
+          "name": "High availability.",
+          "description": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. EN"
+        },
+        "item6": {
+          "name": "Resilience.",
+          "description": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. EN"
+        }
+      }
     },
     "stats": {
       "label": "Differentiator",
@@ -41,7 +181,7 @@
       "mttr": "MTTR",
       "response": "Response"
     },
-    "cta": {
+    "cta1": {
       "title": "If your technology is slowing down your business, you don't need more noise.",
       "description": "You need an honest diagnosis, a viable path and a team that has already been through similar scenarios.",
       "button": "Let's talk",
@@ -169,71 +309,69 @@
     "description": "Discover the success stories of our clients."
   },
   "howWeHelp": {
-    "title": "How We Help",
-    "description": "Discover how we can help you achieve your goals.",
     "hero": {
       "title": "How We Help",
       "description": "We help companies solve their most complex technical challenges.",
       "cta_button": "Tell us about your case",
-      "cta_link": "#",
-      "secondary_link": "#",
       "secondary_text": "Learn more"
     },
-    "no_tasks_label": "We don't execute tasks",
-    "intervention_protocol": "Intervention protocol",
-    "cards": [
-      {
-        "id": 1,
-        "label": "Performance",
-        "title": "Software Architecture and Development",
-        "description": "Specialists in API design and microservices environments that scale without limit. Platforms capable of absorbing real demand."
-      },
-      {
-        "id": 2,
-        "label": "Releases",
-        "title": "DevOps and SRE",
-        "description": "Infrastructure automation and continuous delivery to reduce time to market."
-      },
-      {
-        "id": 3,
-        "label": "Security and compliance",
-        "title": "Cloud Computing",
-        "description": "Resource optimization to guarantee efficiency and cost savings."
-      },
-      {
-        "id": 4,
-        "label": "Impact",
-        "title": "Artificial Intelligence",
-        "description": "Workflow automation with AI-based tools. Integration of RAGs with internal company knowledge."
-      }
-    ],
-    "approach": "Our approach",
-    "timeline": [
-      {
-        "id": 1,
-        "step": "Step 1",
-        "name": "Observability",
-        "description": "We instrument your system to see what really happens."
-      },
-      {
-        "id": 2,
-        "step": "Step 2",
-        "name": "Measurement",
-        "description": "Clear baselines before any change."
-      },
-      {
-        "id": 3,
-        "step": "Step 3",
-        "name": "Experimentation",
-        "description": "Small changes, validated, without risking production."
-      },
-      {
-        "id": 4,
-        "step": "Step 4",
-        "name": "Evidence",
-        "description": "Decisions based on data, not intuition."
-      }
-    ],
+    "servicesBento": {
+      "no_tasks_label": "We don't execute tasks",
+      "intervention_protocol": "Intervention protocol",
+      "cards": [
+          {
+            "id": 1,
+            "label": "Performance",
+            "title": "Software Architecture and Development",
+            "description": "Specialists in API design and microservices environments that scale without limit. Platforms capable of absorbing real demand."
+          },
+          {
+            "id": 2,
+            "label": "Releases",
+            "title": "DevOps and SRE",
+            "description": "Infrastructure automation and continuous delivery to reduce time to market."
+          },
+          {
+            "id": 3,
+            "label": "Security and compliance",
+            "title": "Cloud Computing",
+            "description": "Resource optimization to guarantee efficiency and cost savings."
+          },
+          {
+            "id": 4,
+            "label": "Impact",
+            "title": "Artificial Intelligence",
+            "description": "Automation of workflows with AI-based tools. Integration of RAGs with internal company knowledge."
+          }
+      ]
+    },
+    "timeline":{
+      "approach": "Our approach",
+      "item1": {
+          "id": 1,
+          "step": "Step 1",
+          "name": "Observability",
+          "description": "We instrument your system to see what really happens."
+        },
+      "item2":{
+          "id": 2,
+          "step": "Step 2",
+          "name": "Measurement",
+          "description": "Clear baselines before any change."
+        },
+      "item3":  {
+          "id": 3,
+          "step": "Step 3",
+          "name": "Experimentation",
+          "description": "Small changes, validated, without risking production."
+        },
+      "item4": {
+          "id": 4,
+          "step": "Step 4",
+          "name": "Evidence",
+          "description": "Decisions based on data, not intuition."
+        }
+    },
     "dna_company": {
       "title": "Virtual Cave DNA",
       "paragraphs": [
@@ -261,14 +399,12 @@
         "label": "Cases",
         "title": "Architecture and development",
         "buttonText": "View cases",
-        "buttonHref": "#",
         "titleColor": "text-white"
       },
       {
         "label": "View cases",
         "title": "DevOps and SRE",
         "buttonText": "View cases",
-        "buttonHref": "#",
         "titleColor": "text-vc-white"
       }
     ],
@@ -579,6 +715,6 @@
       "address": "Carrer Licorers, 39, 07141 Es Figueral - Can Farineta, Illes Balears, Spain",
       "linkedin": "LinkedIn"
     },
-    "copyright": "2026 Virtual Cave. All rights reserved."
+    "copyright": "2026 Virtual Cave SL. All rights reserved."
   }
 }
