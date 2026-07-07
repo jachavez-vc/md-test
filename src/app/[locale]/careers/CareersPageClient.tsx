@@ -198,7 +198,7 @@ export default function CareersPageClient() {
               </div>
               <p className="mt-4 text-sm/6 text-gray-500">
                 {t('form.privacy_note')}{' '}
-                <a href="#" className="font-semibold whitespace-nowrap text-vc-magenta-primary">
+                <a href="privacy-policy" className="font-semibold whitespace-nowrap text-vc-magenta-primary">
                   {t('form.privacy_link')}
                 </a>
                 .

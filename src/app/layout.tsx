@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import { FaviconSwitcher } from '@/components/FaviconSwitcher'
+import { GoogleAnalytics } from '@/components/analytics/GoogleAnalytics'
+import { ConsentProvider } from '@/components/consent/ConsentProvider'
 
 export const metadata: Metadata = {
   title: 'Virtual Cave',
@@ -16,8 +18,11 @@ export default function RootLayout({
 }) {
   return (
     <>
+      <GoogleAnalytics />
       <FaviconSwitcher />
-      {children}
+      <ConsentProvider>
+        {children}
+      </ConsentProvider>
     </>
   )
 }

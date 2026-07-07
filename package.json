@@ -11,6 +11,10 @@
   "dependencies": {
     "@headlessui/react": "^2.2.10",
     "@heroicons/react": "^2.2.0",
+    "@hookform/resolvers": "^5.4.0",
+    "@next/third-parties": "^16.2.10",
+    "js-cookie": "^3.0.8",
+    "lucide-react": "^1.23.0",
     "mermaid": "^11.15.0",
     "next": "16.2.9",
     "next-intl": "^4.13.0",
@@ -22,10 +26,12 @@
     "rehype-sanitize": "^6.0.0",
     "remark-gfm": "^4.0.1",
     "swiper": "^12.2.0",
-    "unist-util-visit": "^5.1.0"
+    "unist-util-visit": "^5.1.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/js-cookie": "^3.0.6",
     "@types/node": "^20.19.43",
     "@types/react": "^19",
     "@types/react-dom": "^19",

@@ -2,6 +2,7 @@
   "nav": {
     "how_we_help": "Como ayudamos",
     "success_stories": "Casos de éxito",
+    "sectors": "Sectores",
     "item_success_stories": {
       "scalability": {
         "name": "Retail",
@@ -83,11 +84,46 @@
     "hero": {
       "title": "¿Tu software falla cuando más lo necesitas?",
       "subtitle": "Cada minuto te cuesta dinero, clientes y confianza. Ayudamos a empresas a escalar sin drama técnico.",
-      "cta": "Hablemos",
-      "cta_secondary": "Saber más"
+      "cta": "Cuentanos que esta fallando",
+      "cta_secondary": "Ver casos de éxito"
+    },
+    "bento": {
+      "title": "Síntomas",
+      "subtitle": "Esto suele pasar cuando",
+      "items":{
+        "item1":{
+          "title": "Escalabilidad",
+          "subtitle": "Arquitectura y Desarrollo Software",
+          "description": "Tu arquitectura no escala al ritmo del negocio. Cada cambio es un riesgo y cada despliegue un dolor de cabeza."
+        },
+        "item2":{
+          "title": "Visibilidad",
+          "subtitle": "Mejor visibilidad",
+          "description": "No tienes visibilidad real de lo que ocurre en el sistema. Cada incidente es una sorpresa y cada degradación un misterio."
+        },
+        "item3":{
+          "title": "Legacy",
+          "subtitle": "Gestión de sistemas heredados",
+          "description": "Dependes de sistemas antiguos que frenan la innovación. Cada cambio es un riesgo y cada despliegue un dolor de cabeza."
+        },
+        "item4":{
+          "title": "Operativa",
+          "subtitle": "Optimización de operaciones",
+          "description": "Tu equipo vive apagando fuegos en lugar de crear valor. Cada incidente es una sorpresa y cada degradación un misterio."
+        },
+        "item5":{
+          "title": "Coste",
+          "subtitle": "Reducción de costes",
+          "description": "Cada cambio cuesta demasiado tiempo y dinero. Cada despliegue es un riesgo y cada degradación un misterio."
+        }
+      }
+    },
+    "reframe": {
+      "title": "De error técnico a bloqueo de negocio.",
+      "detail": "No tienes un problema de tecnología. Tienes un problema de crecimiento bloqueado."
     },
     "dna_company": {
-      "title": "ADN Virtual Cave",
+      "title": "Aquí es donde marcamos la diferencia",
       "paragraphs": [
         "Virtual Cave es una consultora boutique IT con foco en software, cloud, DevOps, observabilidad, IA aplicada y management técnico. El común denominador no es la tecnología: es el tipo de problema que resolvemos.",
         "Nos llaman cuando crecer da miedo, cuando producción manda demasiado o cuando el legacy lleva años cobrando intereses. No vendemos discurso aspiracional. Vendemos criterio, ejecución y capacidad para dejar una base más sólida que la que encontramos.",
@@ -185,7 +221,7 @@
       "title": "Si tu tecnología está frenando al negocio, ya no necesitas más ruido.",
       "description": "Necesitas un diagnóstico honesto, una ruta viable y un equipo que ya haya pasado por escenarios parecidos.",
       "button": "Hablemos",
-      "secondary": "Saber más"
+      "secondary": "Ver casos de éxito"
     }
   },
   "contact": {
@@ -657,7 +693,37 @@
       }
     ]
   },
+  "sectors":{
 
+  },
+  "consent": {
+    "title": "Gestión de Cookies y Privacidad",
+    "description": "Utilizamos cookies para mejorar tu experiencia. Puedes personalizar tus preferencias en cualquier momento.",
+    "privacyPolicy": "Política de privacidad",
+    "customize": "Personalizar",
+    "rejectAll": "Rechazar todo",
+    "acceptAll": "Aceptar todo",
+    "manageConsent": "Gestionar consentimiento",
+    "alwaysActive": "Siempre activo",
+    "savePreferences": "Guardar preferencias",
+    "cancel": "Cancelar",
+    "necessary": {
+      "title": "Cookies Necesarias",
+      "description": "Cookies esenciales para que el sitio funcione correctamente. Incluyen autenticación, seguridad y funcionalidades básicas."
+    },
+    "analytics": {
+      "title": "Análisis",
+      "description": "Nos ayudan a entender cómo usas nuestro sitio. Google Analytics registra qué páginas visitas y cómo interactúas con ellas."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "description": "Utilizadas para mostrarte anuncios relevantes en función de tus intereses. Google Ads personaliza el contenido basado en tu comportamiento."
+    },
+    "preferences": {
+      "title": "Preferencias",
+      "description": "Permiten personalizar tu experiencia en el sitio, como idioma preferido o región."
+    }
+  },
   "footer": {
     "description": "Virtual Cave entra cuando la arquitectura, la operación o el legacy ya están bloqueando ingresos, experiencia o velocidad de ejecución.",
     "sections": {
@@ -704,9 +770,10 @@
       "press": "Prensa"
     },
     "legal": {
-      "terms_of_service": "Términos de servicio",
+      "legal_information": "Información legal",
       "privacy_policy": "Política de privacidad",
-      "license": "Licencia"
+      "cookie_policy": "Política de cookies",
+      "whistleblowing_channel": "Canal de denuncias"
     },
     "direct_canal":{
       "title": "Canal directo",

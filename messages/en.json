@@ -2,6 +2,7 @@
   "nav": {
     "how_we_help": "How We Help",
     "success_stories": "Success Stories",
+    "sectors": "Sectors",
     "item_success_stories": {
       "scalability": {
         "name": "No scale",
@@ -81,10 +82,45 @@
     "title": "Welcome",
     "description": "This is the home page.",
     "hero": {
-      "title": "Your system fails when you need it most",
-      "subtitle": "And every minute costs you money, customers and trust. We help companies scale without technical drama.",
-      "cta": "Let's talk",
-      "cta_secondary": "Learn more"
+      "title": "Does your software fail when you need it most?",
+      "subtitle": "Every minute costs you money, customers, and trust. We help companies scale without technical drama.",
+      "cta": "Tell us what's failing",
+      "cta_secondary": "See success stories"
+    },
+    "bento": {
+      "title": "Symptoms",
+      "subtitle": "This usually happens when",
+      "items":{
+        "item1":{
+          "title": "Scalability",
+          "subtitle": "Architecture and Software Development",
+          "description": "Your architecture doesn't scale with the business. Every change is a risk and every deployment is a headache."
+        },
+        "item2":{
+          "title": "Visibility",
+          "subtitle": "Better visibility",
+          "description": "You don't have real visibility into what's happening in the system. Every incident is a surprise and every degradation a mystery."
+        },
+        "item3":{
+          "title": "Legacy",
+          "subtitle": "Legacy system management",
+          "description": "You depend on old systems that hinder innovation. Every change is a risk and every deployment a headache."
+        },
+        "item4":{
+          "title": "Operations",
+          "subtitle": "Operations optimization",
+          "description": "Your team is constantly putting out fires instead of creating value. Every incident is a surprise and every degradation a mystery."
+        },
+        "item5":{
+          "title": "Cost",
+          "subtitle": "Cost reduction",
+          "description": "Every change costs too much time and money. Every deployment is a risk and every degradation a mystery."
+        }
+      }
+    },
+    "reframe": {
+      "title": "From technical error to business blockage",
+      "detail": "You don't have a technology problem. You have a growth problem."
     },
     "dna_company": {
       "title": "Virtual Cave DNA",
@@ -185,7 +221,7 @@
       "title": "If your technology is slowing down your business, you don't need more noise.",
       "description": "You need an honest diagnosis, a viable path and a team that has already been through similar scenarios.",
       "button": "Let's talk",
-      "secondary": "Learn more"
+      "secondary": "See success stories"
     }
   },
   "contact": {
@@ -227,7 +263,7 @@
     "description": "Learn more about our app."
   },
   "allCases":{
-    "title": "Real Transformations",
+    "title": "Retail",
     "description": "Cases where deep engineering changed the game. Data, context, decisions made.",
     "cases": {
       "scalability": {
@@ -657,7 +693,37 @@
       }
     ]
   },
+"sectors":{
 
+  },
+  "consent": {
+    "title": "Cookie and Privacy Management",
+    "description": "We use cookies to improve your experience. You can customize your preferences at any time.",
+    "privacyPolicy": "Privacy policy",
+    "customize": "Customize",
+    "rejectAll": "Reject all",
+    "acceptAll": "Accept all",
+    "manageConsent": "Manage consent",
+    "alwaysActive": "Always active",
+    "savePreferences": "Save preferences",
+    "cancel": "Cancel",
+    "necessary": {
+      "title": "Necessary Cookies",
+      "description": "Essential cookies required for the site to work properly. These include authentication, security, and basic functionality."
+    },
+    "analytics": {
+      "title": "Analytics",
+      "description": "Help us understand how you use our site. Google Analytics records which pages you visit and how you interact with them."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "description": "Used to show you relevant ads based on your interests. Google Ads personalizes content based on your behavior."
+    },
+    "preferences": {
+      "title": "Preferences",
+      "description": "Allow you to customize your site experience, such as preferred language or region."
+    }
+  },
   "footer": {
     "description": "Virtual Cave enters when architecture, operations, or legacy systems are blocking revenue, experience, or execution speed.",
     "sections": {
@@ -704,9 +770,10 @@
       "press": "Press"
     },
     "legal": {
-      "terms_of_service": "Terms of service",
+      "legal_information": "Legal Information",
       "privacy_policy": "Privacy policy",
-      "license": "License"
+      "cookie_policy": "Cookie policy",
+      "whistleblowing_channel": "Whistleblowing Channel"
     },
     "direct_canal":{
       "title": "Direct Canal",

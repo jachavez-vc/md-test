@@ -289,6 +289,120 @@ const people = [
          backgroundImage="/img/hero1.webp"
         />
 
+        <div className="bg-white py-24 sm:py-32">
+          <div className="mx-auto max-w-2xl px-6 lg:max-w-7xl lg:px-8">
+            <h2 className="text-base/7 font-semibold text-vc-magenta-primary">{t('bento.title')}</h2>
+            <p className="mt-2 max-w-lg text-4xl font-semibold tracking-tight text-pretty text-gray-950 sm:text-5xl">
+              {t('bento.subtitle')}
+            </p>
+            <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-16 lg:grid-cols-6 lg:grid-rows-2">
+              <div className="relative lg:col-span-3">
+                <div className="absolute inset-0 rounded-lg bg-white max-lg:rounded-t-4xl lg:rounded-tl-4xl" />
+                <div className="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] max-lg:rounded-t-[calc(2rem+1px)] lg:rounded-tl-[calc(2rem+1px)]">
+                  <img
+                    alt=""
+                    src="https://cdn.pixabay.com/photo/2016/03/27/19/03/rock-climbing-1283693_1280.jpg"
+                    className="h-80 object-cover object-left"
+                  />
+                  <div className="p-10 pt-4">
+                    <h3 className="text-sm/4 font-semibold text-vc-magenta-primary">{t('bento.items.item1.subtitle')}</h3>
+                    <p className="mt-2 text-lg font-medium tracking-tight text-gray-950">{t('bento.items.item1.title')}</p>
+                    <p className="mt-2 max-w-lg text-sm/6 text-gray-600">
+                      {t('bento.items.item1.description')}
+                    </p>
+                  </div>
+                </div>
+                <div className="pointer-events-none absolute inset-0 rounded-lg shadow-sm outline outline-black/5 max-lg:rounded-t-4xl lg:rounded-tl-4xl" />
+              </div>
+              <div className="relative lg:col-span-3">
+                <div className="absolute inset-0 rounded-lg bg-white lg:rounded-tr-4xl" />
+                <div className="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-tr-[calc(2rem+1px)]">
+                  <img
+                    alt=""
+                    src="https://cdn.pixabay.com/photo/2016/11/27/21/42/stock-1863880_1280.jpg"
+                    className="h-80 object-cover object-left lg:object-right"
+                  />
+                  <div className="p-10 pt-4">
+                    <h3 className="text-sm/4 font-semibold text-vc-magenta-primary">{t('bento.items.item2.title')}</h3>
+                    <p className="mt-2 text-lg font-medium tracking-tight text-gray-950">{t('bento.items.item2.subtitle')}</p>
+                    <p className="mt-2 max-w-lg text-sm/6 text-gray-600">
+                      {t('bento.items.item2.description')}
+                    </p>
+                  </div>
+                </div>
+                <div className="pointer-events-none absolute inset-0 rounded-lg shadow-sm outline outline-black/5 lg:rounded-tr-4xl" />
+              </div>
+              <div className="relative lg:col-span-2">
+                <div className="absolute inset-0 rounded-lg bg-white lg:rounded-bl-4xl" />
+                <div className="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-bl-[calc(2rem+1px)]">
+                  <img
+                    alt=""
+                    src="https://cdn.pixabay.com/photo/2022/12/22/10/14/mining-7671908_1280.jpg"
+                    className="h-80 object-cover object-left"
+                  />
+                  <div className="p-10 pt-4">
+                    <h3 className="text-sm/4 font-semibold text-vc-magenta-primary">{t('bento.items.item3.title')}</h3>
+                    <p className="mt-2 text-lg font-medium tracking-tight text-gray-950">{t('bento.items.item3.subtitle')}</p>
+                    <p className="mt-2 max-w-lg text-sm/6 text-gray-600">
+                      {t('bento.items.item3.description')}
+                    </p>
+                  </div>
+                </div>
+                <div className="pointer-events-none absolute inset-0 rounded-lg shadow-sm outline outline-black/5 lg:rounded-bl-4xl" />
+              </div>
+              <div className="relative lg:col-span-2">
+                <div className="absolute inset-0 rounded-lg bg-white" />
+                <div className="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)]">
+                  <img
+                    alt=""
+                    src="https://cdn.pixabay.com/photo/2016/11/23/04/53/firefighters-1851945_1280.jpg"
+                    className="h-80 object-cover"
+                  />
+                  <div className="p-10 pt-4">
+                    <h3 className="text-sm/4 font-semibold text-vc-magenta-primary">{t('bento.items.item4.title')}</h3>
+                    <p className="mt-2 text-lg font-medium tracking-tight text-gray-950">{t('bento.items.item4.subtitle')}</p>
+                    <p className="mt-2 max-w-lg text-sm/6 text-gray-600">
+                      {t('bento.items.item4.description')}
+                    </p>
+                  </div>
+                </div>
+                <div className="pointer-events-none absolute inset-0 rounded-lg shadow-sm outline outline-black/5" />
+              </div>
+              <div className="relative lg:col-span-2">
+                <div className="absolute inset-0 rounded-lg bg-white max-lg:rounded-b-4xl lg:rounded-br-4xl" />
+                <div className="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] max-lg:rounded-b-[calc(2rem+1px)] lg:rounded-br-[calc(2rem+1px)]">
+                  <img
+                    alt=""
+                    src="https://cdn.pixabay.com/photo/2022/07/07/11/53/purchase-7307064_1280.jpg"
+                    className="h-80 object-cover"
+                  />
+                  <div className="p-10 pt-4">
+                    <h3 className="text-sm/4 font-semibold text-vc-magenta-primary">{t('bento.items.item5.title')}</h3>
+                    <p className="mt-2 text-lg font-medium tracking-tight text-gray-950">{t('bento.items.item5.subtitle')}</p>
+                    <p className="mt-2 max-w-lg text-sm/6 text-gray-600">
+                      {t('bento.items.item5.description')}
+                    </p>
+                  </div>
+                </div>
+                <div className="pointer-events-none absolute inset-0 rounded-lg shadow-sm outline outline-black/5 max-lg:rounded-b-4xl lg:rounded-br-4xl" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/*  */}
+
+        <div className="bg-vc-magenta-primary px-6 py-24 sm:py-32 lg:px-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="text-5xl font-semibold tracking-tight text-white sm:text-7xl">{t('reframe.title')}</h2>
+            <p className="mt-8 text-lg font-medium text-pretty text-white sm:text-xl/8">
+              {t('reframe.detail')}
+            </p>
+          </div>
+        </div>
+
+        {/* DNACOMPANY */}
+
         <DnaCompany
                 title={t('dna_company.title')}
                 paragraphs={[

@@ -93,18 +93,18 @@ export default function Footer() {
   ];
 
   const serviceLinks: FooterLink[] = [
-    { name: t('services.architecture'), href: '#' },
-    { name: t('services.development'), href: '#' },
-    { name: t('services.devops'), href: '#' },
-    { name: t('services.architecture_cloud'), href: '#' },
-    { name: t('services.ia_automation'), href: '#' },
-    { name: t('services.observability'), href: '#' },
+    { name: t('services.architecture'), href: `/${locale}/services/architecture` },
+    { name: t('services.development'), href: `/${locale}/services/development` },
+    { name: t('services.devops'), href: `/${locale}/services/devops` },
+    { name: t('services.architecture_cloud'), href: `/${locale}/services/architecture-cloud` },
+    { name: t('services.ia_automation'), href: `/${locale}/services/ia-automation` },
+    { name: t('services.observability'), href: `/${locale}/services/observability` },
   ];
-
   const legalLinks: FooterLink[] = [
-    { name: t('legal.terms_of_service'), href: '#' },
-    { name: t('legal.privacy_policy'), href: '#' },
-    { name: t('legal.license'), href: '#' },
+    { name: t('legal.legal_information'), href: `/${locale}/legal-information` },
+    { name: t('legal.privacy_policy'), href: `/${locale}/privacy-policy` },
+    { name: t('legal.cookie_policy'), href: `/${locale}/cookie-policy` },
+    { name: t('legal.whistleblowing_channel'), href: `https://compliance.legalsending.com/canal/?C=48602469019022386` },
   ];
 
   return (

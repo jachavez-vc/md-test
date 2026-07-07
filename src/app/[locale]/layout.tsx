@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { Montserrat } from 'next/font/google';
 import { routing } from '@/i18n/routing';
 import Navbar from '@/components/Navbar';
+import { CookieConsentBanner } from '@/components/consent/CookieConsentBanner';
 import '../globals.css';
 import Footer from '@/components/Footer';
 
@@ -35,6 +36,7 @@ export default async function LocaleLayout({
           <Navbar />
           <main className="w-full mt-20">{children}</main>
           <Footer />
+          <CookieConsentBanner />
         </NextIntlClientProvider>
       </body>
     </html>

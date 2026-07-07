@@ -188,6 +188,9 @@ const callsToActionProblems = [
               <a href={`/${locale}/how-we-help`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/how-we-help`) || isActive(`/${locale}/como-ayudamos`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2 ' : ''}`}>
                 {t('how_we_help')}
               </a>
+              <a href={`/${locale}/sectors`} className={`text-sm/6 font-medium text-gray-900 whitespace-nowrap ${isActive(`/${locale}/sectors`) || isActive(`/${locale}/sectores`) ? 'underline decoration-vc-magenta-deep underline-offset-10 decoration-2 ' : ''}`}>
+                {t('sectors')}
+              </a>
               <Popover>
                 <PopoverButton className="flex items-center gap-x-1 text-sm/6 font-medium text-gray-900 whitespace-nowrap cursor-pointer">
                   {t('success_stories')}

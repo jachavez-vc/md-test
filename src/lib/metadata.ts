@@ -42,6 +42,10 @@ const pageMetadata: Record<string, Record<string, Metadata>> = {
       title: 'Nosotros - Virtual Cave',
       description: 'Conoce más sobre nuestro equipo y valores',
     },
+    'sectores': {
+      title: 'Sectores - Virtual Cave',
+      description: 'Conoce más sobre los sectores que atendemos y nuestra experiencia',
+    },
   },
   en: {
     'home': {
@@ -83,6 +87,10 @@ const pageMetadata: Record<string, Record<string, Metadata>> = {
     'nosotros': {
       title: 'About Us - Virtual Cave',
       description: 'Learn more about our team and values',
+    },
+    'sectores': {
+      title: 'Sectors - Virtual Cave',
+      description: 'Learn more about the sectors we serve and our expertise',
     },
   },
 };

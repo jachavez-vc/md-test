@@ -66,6 +66,26 @@ export const routing = defineRouting({
       es: '/caidas-produccion',
       en: '/outages'
     },
+    '/sectors': {
+      es: '/sectores',
+      en: '/sectors'
+    },
+    '/sectors2': {
+      es: '/sectores2',
+      en: '/sectors2'
+    },
+    '/terms-of-service': {
+      es: '/terminos-de-servicio',
+      en: '/terms-of-service'
+    },
+    '/privacy-policy': {
+      es: '/politica-de-privacidad',
+      en: '/privacy-policy'
+    },
+    '/license': {
+      es: '/licencia',
+      en: '/license'
+    },
     '/swiper': {
       es: '/swiper',
       en: '/swiper'

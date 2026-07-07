@@ -34,29 +34,12 @@ export default function HeroSimple({
 }: HeroSimpleProps) {
   return (
     <div className="relative isolate overflow-hidden bg-white">
-      <svg
-        aria-hidden="true"
-        className="absolute inset-0 -z-10 size-full mask-[radial-gradient(100%_100%_at_top_right,white,transparent)] stroke-gray-200"
-      >
-        <defs>
-          <pattern
-            x="50%"
-            y={-1}
-            id="hero-pattern"
-            width={200}
-            height={200}
-            patternUnits="userSpaceOnUse"
-          >
-            <path d="M.5 200V.5H200" fill="none" />
-          </pattern>
-        </defs>
-        <rect fill="url(#hero-pattern)" width="100%" height="100%" strokeWidth={0} />
-      </svg>
+     
       <div className="mx-auto max-w-7xl px-6 pt-10 pb-24 sm:pb-32 lg:flex lg:px-8 lg:py-40">
         <div className="mx-auto max-w-2xl lg:mx-0 lg:shrink-0 lg:pt-8">
           <div className="mt-24 sm:mt-32 lg:mt-16">
             <a href="#" className="inline-flex space-x-6">
-              <span className="rounded-full bg-indigo-50 px-3 py-1 text-sm/6 font-semibold text-vc-magenta-deep ring-1 ring-indigo-600/20 ring-inset">
+              <span className="rounded-full bg-indigo-50 px-3 py-1 text-sm/6 font-semibold text-vc-magenta-primary ring-1 ring-indigo-600/20 ring-inset">
                 {badgeLabel}
               </span>
               <span className="inline-flex items-center space-x-2 text-sm/6 font-medium text-gray-600">
@@ -74,7 +57,7 @@ export default function HeroSimple({
           <div className="mt-10 flex items-center gap-x-6">
             <a
               href={primaryButtonHref}
-              className="rounded-md bg-vc-magenta-deep px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-vc-magenta-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              className="rounded-md bg-vc-magenta-primary px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-vc-magenta-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
             >
               {primaryButtonText}
             </a>
@@ -85,13 +68,13 @@ export default function HeroSimple({
         </div>
         <div className="mx-auto mt-16 flex max-w-2xl sm:mt-24 lg:mt-0 lg:mr-0 lg:ml-10 lg:max-w-none lg:flex-none xl:ml-32">
           <div className="max-w-3xl flex-none sm:max-w-5xl lg:max-w-none">
-            <div className="-m-2 rounded-xl bg-gray-900/5 p-2 ring-1 ring-gray-900/10 ring-inset lg:-m-4 lg:rounded-2xl lg:p-4">
+            <div className="-m-2 bg-gray-900/5 p-2 lg:-m-4 lg:p-4">
               <img
                 alt={imageAlt}
                 src={imageSrc}
                 width={imageWidth}
                 height={imageHeight}
-                className="w-304 rounded-md bg-gray-50 shadow-xl ring-1 ring-gray-900/10"
+                className="w-304  bg-gray-50 shadow-xl ring-1 "
               />
             </div>
           </div>
