@@ -86,14 +86,14 @@ export const CookieConsentBanner: React.FC = () => {
             <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
               <button
                 onClick={() => setShowDetails(true)}
-                className="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors"
+                className="px-4 py-2 text-sm font-medium text-white bg-vc-magenta-primary hover:bg-vc-magenta-deep rounded-lg transition-colors"
                 aria-label="Manage cookie preferences"
               >
                 {t('customize')}
               </button>
               <button
                 onClick={handleRejectAll}
-                className="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors"
+                className="px-4 py-2 text-sm font-medium text-white bg-vc-magenta-primary hover:bg-vc-magenta-deep rounded-lg transition-colors"
               >
                 {t('rejectAll')}
               </button>
@@ -218,7 +218,7 @@ export const CookieConsentBanner: React.FC = () => {
             <div className="sticky bottom-0 bg-gray-50 border-t border-gray-200 p-4 sm:p-6 flex gap-3 justify-end">
               <button
                 onClick={() => setShowDetails(false)}
-                className="px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 hover:bg-gray-50 rounded-lg transition-colors"
+                className="px-4 py-2 text-sm font-medium text-white bg-vc-magenta-primary border border-gray-300 hover:bg-vc-magenta-deep rounded-lg transition-colors"
               >
                 {t('cancel')}
               </button>

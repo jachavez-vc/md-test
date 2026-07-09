@@ -39,7 +39,6 @@ export async function generateMetadata({
   return getPageMetadata(locale, 'home');
 }
 
-
 const getLocalizedPath = (pathname: string, locale: string) => {
   const pathnames = routing.pathnames as Record<string, Record<string, string> | string>;
   const localePathname = pathnames[pathname];
@@ -55,225 +54,212 @@ const getLocalizedPath = (pathname: string, locale: string) => {
 export default function HomePage() {
   const t = useTranslations('home');
   const locale = useLocale();
-  // Feature items will be populated from translations
-const buildFeatures = (t: (key: string) => string) => [
-  {
-    id: 0,
-    name: 'Escalabilidad',
-    description: 'Descripción de problemas de escalabilidad',
-    icon: featuresIcon[0]?.icon,
-  },
-  {
-    id: 1,
-    name: 'Legacy',
-    description: 'Descripción de legacy',
-    icon: featuresIcon[1]?.icon,
-  },
-  {
-    id: 2,
-    name: 'Falta de observabilidad',
-    description: 'Descripción de falta de observabilidad',
-    icon: featuresIcon[2]?.icon,
-  },
-  {
-    id: 3,
-    name: 'Equipos apagando incendios',
-    description: 'Descripción de equipos apagando incendios',
-    icon: featuresIcon[3]?.icon,
-  },
-  {
-    id: 4,
-    name: 'Costes crecientes',
-    description: 'Descripción de costes crecientes',
-    icon: featuresIcon[4]?.icon,
-  },
-  {
-    id: 5,
-    name: 'Rendimiento',
-    description: 'Descripción de rendimiento',
-    icon: featuresIcon[5]?.icon,
-  },
-]
+/*
+  const primaryFeatures = (t: ReturnType<typeof useTranslations>) => [
+    {
+      name: t('features1.items.item1.label'),
+      description:
+        t('features1.items.item1.description'),
+      href: '#',
+      icon: BoltIcon,
+    },
+    {
+      name: t('features1.items.item2.label'),
+      description:
+        t('features1.items.item2.description'),
+      href: '#',
+      icon: UsersIcon,
+    },
+    {
+      name: t('features1.items.item3.label'),
+      description:
+        t('features1.items.item3.description'),
+      href: '#',
+      icon: CalendarDaysIcon,
+    },
+  ];
+  */
 
-const featuresIcon = [
-  {
-    id: 1,
-    icon: InboxIcon,
-  },
-  {
-    id: 2,
-    icon: UsersIcon,
-  },
-  {
-    id: 3,
-    icon: TrashIcon,
-  },
-  {
-    id: 4,
-    icon: PencilSquareIcon,
-  },
-  {
-    id: 5,
-    icon: DocumentChartBarIcon,
-  },
-  {
-    id: 6,
-    icon: ArrowUturnLeftIcon,
-  }
-]
-const featureGridData = buildFeatures(t)
+  const secondaryFeatures = [
+    {
+      name: t('features2.items.item1.name'),
+      description: t('features2.items.item1.description'),
+      icon: CloudArrowUpIcon,
+    },
+    {
+      name: t('features2.items.item2.name'),
+      description: t('features2.items.item2.description'),
+      icon: LockClosedIcon,
+    },
+    {
+      name: t('features2.items.item3.name'),
+      description: t('features2.items.item3.description'),
+      icon: ArrowPathIcon,
+    },
+    {
+      name: t('features2.items.item4.name'),
+      description: t('features2.items.item4.description'),
+      icon: FingerPrintIcon,
+    },
+    {
+      name: t('features2.items.item5.name'),
+      description: t('features2.items.item5.description'),
+      icon: Cog6ToothIcon,
+    },
+    {
+      name: t('features2.items.item6.name'),
+      description: t('features2.items.item6.description'),
+      icon: ServerIcon,
+    },
+  ];
+/*
+  const stats = (t: ReturnType<typeof useTranslations>) => [
+    { id: 1, name: t('stats.uptime'), value: '99.9%' },
+    { id: 2, name: t('stats.mttr'), value: '-60%' },
+    { id: 3, name: t('stats.response'), value: '15m' },
+  ]
+  */
 
-const primaryFeatures = (t: ReturnType<typeof useTranslations>) => [
-  {
-    name: t('features1.items.item1.label'),
-    description:
-      t('features1.items.item1.description'),
-    href: '#',
-    icon: BoltIcon,
-  },
-  {
-    name: t('features1.items.item2.label'),
-    description:
-      t('features1.items.item2.description'),
-    href: '#',
-    icon: UsersIcon,
-  },
-  {
-    name: t('features1.items.item3.label'),
-    description:
-      t('features1.items.item3.description'),
-    href: '#',
-    icon: CalendarDaysIcon,
-  },
-]
-const secondaryFeatures = (t: ReturnType<typeof useTranslations>) => [
-  {
-    name: t('features2.items.item1.name'),
-    description: t('features2.items.item1.description'),
-    icon: CloudArrowUpIcon,
-  },
-  {
-    name: t('features2.items.item2.name'),
-    description: t('features2.items.item2.description'),
-    icon: LockClosedIcon,
-  },
-  {
-    name: t('features2.items.item3.name'),
-    description: t('features2.items.item3.description'),
-    icon: ArrowPathIcon,
-  },
-  {
-    name: t('features2.items.item4.name'),
-    description: t('features2.items.item4.description'),
-    icon: FingerPrintIcon,
-  },
-  {
-    name: t('features2.items.item5.name'),
-    description: t('features2.items.item5.description'),
-    icon: Cog6ToothIcon,
-  },
-  {
-    name: t('features2.items.item6.name'),
-    description: t('features2.items.item6.description'),
-    icon: ServerIcon,
-  },
-]
-const stats = (t: ReturnType<typeof useTranslations>) => [
-  { id: 1, name: t('stats.uptime'), value: '99.9%' },
-  { id: 2, name: t('stats.mttr'), value: '-60%' },
-  { id: 3, name: t('stats.response'), value: '15m' },
-]
+/*
+  const features = [
+    {
+      name: 'Push to deploy',
+      description:
+        'Commodo nec sagittis tortor mauris sed. Turpis tortor quis scelerisque diam id accumsan nullam tempus. Pulvinar etiam lacus volutpat eu.',
+      href: '#',
+      icon: CloudArrowUpIcon,
+    },
+    {
+      name: 'SSL certificates',
+      description:
+        'Pellentesque enim a commodo malesuada turpis eleifend risus. Facilisis donec placerat sapien consequat tempor fermentum nibh.',
+      href: '#',
+      icon: LockClosedIcon,
+    },
+    {
+      name: 'Simple queues',
+      description:
+        'Pellentesque sit elit congue ante nec amet. Dolor aenean curabitur viverra suspendisse iaculis eget. Nec mollis placerat ultricies euismod.',
+      href: '#',
+      icon: ArrowPathIcon,
+    },
+  ]
+*/
 
-const features = [
-  {
-    name: 'Push to deploy',
-    description:
-      'Commodo nec sagittis tortor mauris sed. Turpis tortor quis scelerisque diam id accumsan nullam tempus. Pulvinar etiam lacus volutpat eu.',
-    href: '#',
-    icon: CloudArrowUpIcon,
-  },
-  {
-    name: 'SSL certificates',
-    description:
-      'Pellentesque enim a commodo malesuada turpis eleifend risus. Facilisis donec placerat sapien consequat tempor fermentum nibh.',
-    href: '#',
-    icon: LockClosedIcon,
-  },
-  {
-    name: 'Simple queues',
-    description:
-      'Pellentesque sit elit congue ante nec amet. Dolor aenean curabitur viverra suspendisse iaculis eget. Nec mollis placerat ultricies euismod.',
-    href: '#',
-    icon: ArrowPathIcon,
-  },
-]
-  const primaryFeaturesData = primaryFeatures(t);
-  const secondaryFeaturesData = secondaryFeatures(t);
-  const statsData = stats(t);
-  const altFeature2Quote = t('alternatingFeatures.1.quote');
+const featureNavy = [
+    {
+      name: t('featureNavy.items.item1.title'),
+      description: t('featureNavy.items.item1.description'),
+      icon: InboxIcon,
+    },
+    {
+      name: t('featureNavy.items.item2.title'),
+      description: t('featureNavy.items.item2.description'),
+      icon: UsersIcon,
+    },
+    {
+      name: t('featureNavy.items.item3.title'),
+      description: t('featureNavy.items.item3.description'),
+      icon: TrashIcon,
+    },
+    {
+      name: t('featureNavy.items.item4.title'),
+      description: t('featureNavy.items.item4.description'),
+      icon: PencilSquareIcon,
+    },
+    {
+      name: t('featureNavy.items.item5.title'),
+      description: t('featureNavy.items.item5.description'),
+      icon: DocumentChartBarIcon,
+    },
+    {
+      name: t('featureNavy.items.item6.title'),
+      description: t('featureNavy.items.item6.description'),
+      icon: ArrowUturnLeftIcon,
+    },
+  ];
+
   const stats1 = [
     { label: t('dna_company.stats.0.label'), value: t('dna_company.stats.0.value') },
     { label: t('dna_company.stats.1.label'), value: t('dna_company.stats.1.value') },
     { label: t('dna_company.stats.2.label'), value: t('dna_company.stats.2.value') },
   ];
 
-  const featuresSectors = [
-  {
-    name: 'Retail',
-    description: 'Today, Next, and Someday cards allow you to defer your dreams into the future.',
-    imageSrc: 'https://cdn.pixabay.com/photo/2015/01/07/10/57/mall-591337_1280.jpg',
-    imageAlt: 'Green cardstock box containing white, beige, and brown cards.',
-  },
-  {
-    name: 'Fintech',
-    description: 'Each refill pack contains plenty of cards to last you a month of procrastination.',
-    imageSrc: 'https://cdn.pixabay.com/photo/2021/08/06/00/37/stock-trading-6525081_1280.jpg',
-    imageAlt: 'Green cardstock box open with 50 cards inside.',
-  },
-  {
-    name: 'Energia',
-    description: 'Flip a card over to doodle during meetings when you should be listening.',
-    imageSrc: 'https://cdn.pixabay.com/photo/2016/05/19/20/00/osorio-wind-farm-1403824_1280.jpg',
-    imageAlt: 'Detail of white today card, beige next card, and brown someday card with dot grid.',
-  },
-  {
-    name: 'Hoteles',
-    description: 'Subscribe and save on routine refill packs to keep you productive all year long.',
-    imageSrc: 'https://cdn.pixabay.com/photo/2013/04/18/14/39/ship-105596_1280.jpg',
-    imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
-  },
-]
+  const people = [
+    {
+      name: 'Arquitectura',
+      role: 'Lo esencial para escalar',
+      imageUrl:
+        'https://cdn.pixabay.com/photo/2023/05/18/18/45/building-8003029_1280.jpg',
+      bio: 'Diseño de arquitecturas robustas, escalables y seguras que sostienen el crecimiento de tus sistemas digitales.',
+    },
+    {
+      name: 'Desarrollo',
+      role: 'Código limpio mantenible y escalable',
+      imageUrl:
+        'https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg',
+      bio: 'Hechos para escalar tu negocio con tecnología eficiente y a medida.',
+    },
+    {
+      name: 'DevOps',
+      role: 'Poner en marcha sin sudar',
+      imageUrl:
+        'https://cdn.pixabay.com/photo/2015/02/15/20/03/lens-637558_1280.jpg',
+      bio: 'Optimización de infraestructuras y despliegues automatizados para acelerar entregas, mejorar estabilidad y escalar sin fricciones.',
+    },
+    {
+      name: 'Automatización con IA',
+      role: 'Mejora procesos y aumenta eficiencia',
+      imageUrl:
+        'https://cdn.pixabay.com/photo/2023/10/04/09/44/ai-generated-8293344_1280.jpg',
+      bio: 'Implementamos automatización inteligente e inteligencia artificial para optimizar procesos, reducir costes y multiplicar la eficiencia.',
+    },
+  ];
 
-const people = [
-  {
-    name: 'Arquitectura',
-    role: 'Lo esencial para escalar',
-    imageUrl:
-      'https://cdn.pixabay.com/photo/2023/05/18/18/45/building-8003029_1280.jpg',
-    bio: 'Diseño de arquitecturas robustas, escalables y seguras que sostienen el crecimiento de tus sistemas digitales.',
-  },
-  {
-    name: 'Desarrollo',
-    role: 'Código limpio mantenible y escalable',
-    imageUrl:
-      'https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg',
-    bio: 'Hechos para escalar tu negocio con tecnología eficiente y a medida.',
-  },
-  {
-    name: 'DevOps',
-    role: 'Poner en marcha sin sudar',
-    imageUrl:
-      'https://cdn.pixabay.com/photo/2015/02/15/20/03/lens-637558_1280.jpg',
-    bio: 'Optimización de infraestructuras y despliegues automatizados para acelerar entregas, mejorar estabilidad y escalar sin fricciones.',
-  },
-  {
-    name: 'Automatización con IA',
-    role: 'Mejora procesos y aumenta eficiencia',
-    imageUrl:
-      'https://cdn.pixabay.com/photo/2023/10/04/09/44/ai-generated-8293344_1280.jpg',
-    bio: 'Implementamos automatización inteligente e inteligencia artificial para optimizar procesos, reducir costes y multiplicar la eficiencia.',
-  },
-]
+  const featuresSectors = [
+    {
+      name: 'Retail',
+      description: 'Today, Next, and Someday cards allow you to defer your dreams into the future.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2015/01/07/10/57/mall-591337_1280.jpg',
+      imageAlt: 'Green cardstock box containing white, beige, and brown cards.',
+    },
+    {
+      name: 'Fintech',
+      description: 'Each refill pack contains plenty of cards to last you a month of procrastination.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2021/08/06/00/37/stock-trading-6525081_1280.jpg',
+      imageAlt: 'Green cardstock box open with 50 cards inside.',
+    },
+    {
+      name: 'Energia',
+      description: 'Flip a card over to doodle during meetings when you should be listening.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2016/05/19/20/00/osorio-wind-farm-1403824_1280.jpg',
+      imageAlt: 'Detail of white today card, beige next card, and brown someday card with dot grid.',
+    },
+    {
+      name: 'Hoteles',
+      description: 'Subscribe and save on routine refill packs to keep you productive all year long.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2013/04/18/14/39/ship-105596_1280.jpg',
+      imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
+    },
+    {
+      name: 'E-commerce',
+      description: 'Each refill pack contains plenty of cards to last you a month of procrastination.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2024/04/05/05/16/e-commerce-8676517_1280.jpg',
+      imageAlt: 'Green cardstock box open with 50 cards inside.',
+    },
+    {
+      name: 'RRHH',
+      description: 'Flip a card over to doodle during meetings when you should be listening.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2023/06/22/07/59/women-8080878_1280.png',
+      imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
+    },
+    {
+      name: 'Tour Operador',
+      description: 'Today, Next, and Someday cards allow you to defer your dreams into the future.',
+      imageSrc: 'https://cdn.pixabay.com/photo/2020/02/20/20/27/beach-4865786_1280.jpg',
+      imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
+    },
+  ]
 
   return (
     <div className="bg-white">
@@ -286,7 +272,7 @@ const people = [
           cta_secondary={t('hero.cta_secondary')}
           cta_section="#feature1"
           //backgroundImage="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2830&q=80&blend=fff&sat=-100&exp=15&blend-mode=overlay"
-         backgroundImage="/img/hero1.webp"
+          backgroundImage="/img/hero1.webp"
         />
 
         <div className="bg-white py-24 sm:py-32">
@@ -414,9 +400,9 @@ const people = [
               />
 
         <GradientFeatureGridNavy
-            title='Problemas'
-            subtitle='Identificamos los problemas que impiden que tu empresa escale y los resolvemos.'
-            features={featureGridData}
+            title={t('featureNavy.title')}
+            subtitle={t('featureNavy.subtitle')}
+            features={featureNavy}
         />
         
         <div className="bg-white px-6 py-24 sm:py-32 lg:px-8">
@@ -456,7 +442,7 @@ const people = [
           description={t('alternatingFeatures.1.description')}
           cta_text={t('alternatingFeatures.1.cta_text')}
           cta_href="#"
-          quote={altFeature2Quote}
+          quote={t('alternatingFeatures.1.quote')}
           image_url="https://cdn.pixabay.com/photo/2020/05/31/19/53/light-bulb-5244001_1280.jpg"
           image_alt="Customer profile user interface"
           icon={SparklesIcon}
@@ -468,7 +454,7 @@ const people = [
           label={t('features2.label')}
           title={t('features2.title')}
           description={t('features2.description')}
-          features={secondaryFeaturesData}
+          features={secondaryFeatures}
         />
 
 

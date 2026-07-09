@@ -118,6 +118,72 @@
         }
       }
     },
+    "featureNavy":{
+      "title": "Problemas",
+      "subtitle": "Identificamos los problemas que impiden que tu empresa escale y los resolvemos.",
+      "items": {
+        "item1": {
+          "title": "Escalabilidad",
+          "description": "Descripción de problemas de escalabilidad"
+        },
+        "item2": {
+          "title": "Legacy",
+          "description": "Descripción de legacy"
+        },
+        "item3": {
+          "title": "Falta de observabilidad",
+          "description": "Descripción de falta de observabilidad"
+        },
+        "item4": {
+          "title": "Equipos apagando incendios",
+          "description": "Descripción de equipos apagando incendios"
+        },
+        "item5": {
+          "title": "Costes crecientes",
+          "description": "Descripción de costes crecientes"
+        },
+        "item6": {
+          "title": "Rendimiento",
+          "description": "Descripción de rendimiento"
+        }
+      }
+    },
+    "services": {
+      "title": "Servicios que marcan la diferencia",
+      "description": "Desde la arquitectura de software hasta la automatización con inteligencia artificial, nuestro equipo de expertos está listo para brindarte soluciones innovadoras y personalizadas.",
+      "items": {
+        "item1":{
+          "title":"Arquitectura",
+          "subtitle":"Lo esencial para escalar",
+          "description":"Diseño de arquitecturas robustas, escalables y seguras que sostienen el crecimiento de tus sistemas digitales."
+        },
+        "item2":{
+          "title":"Desarrollo",
+          "subtitle":"Código limpio mantenible y escalable",
+          "description":"Hechos para escalar tu negocio con tecnología eficiente y a medida."
+        },
+        "item3":{
+          "title":"DevOps y SRE",
+          "subtitle":"Poner en marcha sin sudar",
+          "description":"Optimización de infraestructuras y despliegues automatizados para acelerar entregas, mejorar estabilidad y escalar sin fricciones."
+        },
+        "item4":{
+          "title":"Arquitectura Cloud",
+          "subtitle":"Escala en la nube",
+          "description":"Diseño e implementación de arquitecturas en la nube que garantizan escalabilidad, seguridad y eficiencia."
+        },
+        "item5":{
+          "title":"Ia y automatización",
+          "subtitle":"Mejora procesos y aumenta eficiencia",
+          "description":"Implementamos automatización inteligente e inteligencia artificial para optimizar procesos, reducir costes y multiplicar la eficiencia."
+        },
+        "item6":{
+          "title":"Observabilidad",
+          "subtitle":"Monitorea y mejora continuamente",
+          "description":"Implementamos soluciones de observabilidad para obtener visibilidad completa de tus sistemas, detectar problemas proactivamente y optimizar el rendimiento."
+        }
+      }
+    },
     "reframe": {
       "title": "De error técnico a bloqueo de negocio.",
       "detail": "No tienes un problema de tecnología. Tienes un problema de crecimiento bloqueado."
@@ -409,7 +475,7 @@
         }
     },
     "dna_company": {
-      "title": "ADN Virtual Cave",
+      "title": "Aquí es donde marcamos la diferencia",
       "paragraphs": [
         "Virtual Cave es una consultora boutique IT con foco en software, cloud, DevOps, observabilidad, IA aplicada y management técnico. El común denominador no es la tecnología: es el tipo de problema que resolvemos.",
         "Nos llaman cuando crecer da miedo, cuando producción manda demasiado o cuando el legacy lleva años cobrando intereses. No vendemos discurso aspiracional. Vendemos criterio, ejecución y capacidad para dejar una base más sólida que la que encontramos.",

@@ -118,12 +118,78 @@
         }
       }
     },
+    "featureNavy":{
+      "title": "Problems",
+      "subtitle": "We identify the problems that prevent your company from scaling and solve them.",
+      "items": {
+        "item1": {
+          "title": "Scalability",
+          "description": "Description of scalability problems"
+        },
+        "item2": {
+          "title": "Legacy",
+          "description": "Description of legacy problems"
+        },
+        "item3": {
+          "title": "Lack of observability",
+          "description": "Description of lack of observability problems"
+        },
+        "item4": {
+          "title": "Firefighting teams",
+          "description": "Description of firefighting teams problems"
+        },
+        "item5": {
+          "title": "Rising costs",
+          "description": "Description of rising costs problems"
+        },
+        "item6": {
+          "title": "Performance",
+          "description": "Description of performance problems"
+        }
+      }
+    },
+    "services": {
+      "title": "Services that make a difference",
+      "description": "From software architecture to automation with artificial intelligence, our team of experts is ready to provide you with innovative and personalized solutions.",
+      "items": {
+        "item1":{
+          "title":"Architecture",
+          "subtitle":"Essential for scaling",
+          "description":"Design of robust, scalable, and secure architectures that support the growth of your digital systems."
+        },
+        "item2":{
+          "title":"Development",
+          "subtitle":"Clean, maintainable, and scalable code",
+          "description":"Built to scale your business with efficient and tailored technology."
+        },
+        "item3":{
+          "title":"DevOps and SRE",
+          "subtitle":"Deploy without sweating",
+          "description":"Optimization of infrastructures and automated deployments to accelerate deliveries, improve stability, and scale without friction."
+        },
+        "item4":{
+          "title":"Cloud Architecture",
+          "subtitle":"Scale in the cloud",
+          "description":"Design and implementation of cloud architectures that ensure scalability, security, and efficiency."
+        },
+        "item5":{
+          "title":"AI and Automation",
+          "subtitle":"Improve processes and increase efficiency",
+          "description":"We implement intelligent automation and artificial intelligence to optimize processes, reduce costs, and multiply efficiency."
+        },
+        "item6":{
+          "title":"Observability",
+          "subtitle":"Monitor and continuously improve",
+          "description":"We implement observability solutions to gain complete visibility of your systems, proactively detect issues, and optimize performance."
+        }
+      }
+    },
     "reframe": {
       "title": "From technical error to business blockage",
       "detail": "You don't have a technology problem. You have a growth problem."
     },
     "dna_company": {
-      "title": "Virtual Cave DNA",
+      "title": "Here is where we make a difference",
       "paragraphs": [
         "Virtual Cave is a boutique IT consulting firm focused on software, cloud, DevOps, observability, applied AI and technical management. The common denominator is not the technology: it's the type of problem we solve.",
         "We're called when growing is scary, when production is demanding too much, or when legacy has been accruing interest for years. We don't sell aspirational discourse. We sell judgment, execution and the ability to leave a more solid foundation than what we found.",
@@ -146,15 +212,15 @@
     },
     "alternatingFeatures": [
       {
-        "title": "Mantente al tanto del soporte al cliente",
+        "title": "Stay on top of customer support",
         "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
-        "cta_text": "Comenzar",
+        "cta_text": "Get started",
         "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
       },
       {
-        "title": "Entiende mejor a tus clientes",
+        "title": "Understand your customers better",
         "description": "Semper curabitur ullamcorper posuere nunc sed. Ornare iaculis bibendum malesuada faucibus lacinia porttitor. Pulvinar laoreet sagittis viverra duis. In venenatis sem arcu pretium pharetra at. Lectus viverra dui tellus ornare pharetra.",
-        "cta_text": "Comenzar",
+        "cta_text": "Get started",
         "quote": "Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut."
       }
     ],
@@ -409,7 +475,7 @@
         }
     },
     "dna_company": {
-      "title": "Virtual Cave DNA",
+      "title": "Here is where we make a difference",
       "paragraphs": [
         "Virtual Cave is a boutique IT consulting firm focused on software, cloud, DevOps, observability, applied AI and technical management. The common denominator is not the technology: it's the type of problem we solve.",
         "We're called when growing is scary, when production is demanding too much, or when legacy has been accruing interest for years. We don't sell aspirational discourse. We sell judgment, execution and the ability to leave a more solid foundation than what we found.",

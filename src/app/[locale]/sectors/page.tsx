@@ -62,10 +62,10 @@ export default function SectorsPage() {
   },
   {
     id: 5,
-    name: t(`entry.scalability.name`),
+    name: "Sector 5",
     href: 'md',
     price: '$35',
-    description: t(`entry.scalability.detail`),
+    description: "Descripción de Sector 5",
     imageSrc: '/blog/entry5.png',
     imageAlt: 'Hand holding black machined steel mechanical pencil with brass tip and top.',
   },
@@ -106,132 +106,22 @@ export default function SectorsPage() {
     imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
   },
   {
-    name: 'Energia',
-    description: 'Flip a card over to doodle during meetings when you should be listening.',
-    imageSrc: 'https://cdn.pixabay.com/photo/2016/05/19/20/00/osorio-wind-farm-1403824_1280.jpg',
-    imageAlt: 'Detail of white today card, beige next card, and brown someday card with dot grid.',
+    name: 'E-commerce',
+    description: 'Each refill pack contains plenty of cards to last you a month of procrastination.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2024/04/05/05/16/e-commerce-8676517_1280.jpg',
+    imageAlt: 'Green cardstock box open with 50 cards inside.',
   },
   {
-    name: 'Hoteles',
-    description: 'Subscribe and save on routine refill packs to keep you productive all year long.',
-    imageSrc: 'https://cdn.pixabay.com/photo/2013/04/18/14/39/ship-105596_1280.jpg',
+    name: 'RRHH',
+    description: 'Flip a card over to doodle during meetings when you should be listening.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2023/06/22/07/59/women-8080878_1280.png',
     imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
   },
-]
-
-
-  const posts = [
   {
-    id: 1,
-    title: t(`entry.scalability.name`),
-    href: 'md',
-    description:
-      t(`entry.scalability.detail`),
-    imageUrl:
-      '/blog/entry1.png',
-    date: 'Mar 16, 2026',
-    datetime: '2026-03-16',
-    category: { title: 'Java', href: 'md' },
-    author: {
-      name: 'Raul Villalba',
-      role: 'Tech Lead',
-      href: 'md',
-      imageUrl:
-        '/blog/user.png',
-    },
-  },
-  {
-    id: 2,
-    title: t(`entry.downtime.name`),
-    href: 'md-url',
-    description: t(`entry.downtime.detail`),
-    imageUrl:
-      '/blog/entry1.png',
-    date: 'Mar 10, 2026',
-    datetime: '2026-03-10',
-    category: { title: 'Architecture', href: 'md-url' },
-    author: {
-      name: 'Raul Villalba',
-      role: 'Tech Lead',
-      href: 'md-url',
-      imageUrl:
-        '/blog/user.png',
-    },
-  },
-  {
-    id: 3,
-    title: t(`entry.performance.name`),
-    href: 'md',
-    description:
-      t(`entry.performance.detail`),
-    imageUrl:
-      '/blog/entry1.png',
-    date: 'Feb 12, 2026', 
-    datetime: '2026-02-12',
-    category: { title: 'Github Actions', href: 'md' },
-    author: {
-      name: 'Raul Villalba',
-      role: 'Tech Lead',
-      href: 'md',
-      imageUrl:
-        '/blog/user.png',
-    },
-  },
-  {
-    id: 4,
-    title: t(`entry.legacy.name`),
-    href: '#',
-    description:
-      t(`entry.legacy.detail`),
-    imageUrl:
-      '/blog/entry1.png',
-    date: 'Feb 12, 2026',
-    datetime: '2026-02-12',
-    category: { title: 'Devops', href: 'md-url' },
-    author: {
-      name: 'Raul Villalba',
-      role: 'Tech Lead',
-      href: 'md-url',
-      imageUrl:
-        '/blog/user.png',
-    },
-  },
-  {
-    id: 5,
-    title: t(`entry.scalability.name`),
-    href: 'md',
-    description:
-      t(`entry.scalability.detail`),
-    imageUrl:
-      '/blog/entry1.png',
-    date: 'Mar 16, 2026',
-    datetime: '2026-03-16',
-    category: { title: 'Java', href: 'md' },
-    author: {
-      name: 'Raul Villalba',
-      role: 'Tech Lead',
-      href: 'md',
-      imageUrl:
-        '/blog/user.png',
-    },
-  },
-  {
-    id: 6,
-    title: t(`entry.downtime.name`),
-    href: 'md-url',
-    description: t(`entry.downtime.detail`),
-    imageUrl:
-      '/blog/entry6.png',
-    date: 'Mar 10, 2026',
-    datetime: '2026-03-10',
-    category: { title: 'Architecture', href: 'md-url' },
-    author: {
-      name: 'Raul Villalba',
-      role: 'Tech Lead',
-      href: 'md-url',
-      imageUrl:
-        '/blog/user.png',
-    },
+    name: 'Tour Operador',
+    description: 'Today, Next, and Someday cards allow you to defer your dreams into the future.',
+    imageSrc: 'https://cdn.pixabay.com/photo/2020/02/20/20/27/beach-4865786_1280.jpg',
+    imageAlt: 'Stack of three green cardstock boxes with 3 hole cutouts showing cards inside.',
   },
 ]
 
@@ -280,9 +170,9 @@ export default function SectorsPage() {
 
       {/* section3 section */}
       <Cta2
-        title="Hola"
-        subtitle="Como estás?"
-        button_text="Contactanos"
+        title="¿Te suenan conocidos?"
+        subtitle="Hablanos de tu caso"
+        button_text="Contactar"
         button_href="Ver casos de exito"
       />
 
